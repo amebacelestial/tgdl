@@ -166,7 +166,12 @@ def test_a_healthy_installation(
     assert found["lock"]["summary"].startswith("free")
 
 
-def test_the_text_view(tmp_path: Path, captured: Console, binding: FakeBinding) -> None:
+def test_the_text_view(
+    tmp_path: Path, captured: Console, binding: FakeBinding, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # The export folder sits under pytest's temporary folder, and how deep that one is differs
+    # from machine to machine: a deep one alone earns a "Path length" warning. Here it is short.
+    monkeypatch.setattr(doctor, "_units", lambda text: 40)
     root = healthy(tmp_path / "tgdl-py")
     assert run(root) == 0
     out = captured.export_text()
