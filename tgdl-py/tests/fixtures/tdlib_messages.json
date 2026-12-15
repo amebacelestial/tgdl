@@ -1,0 +1,263 @@
+{
+  "_comment": "Hand-written TDLib 1.8.x JSON samples (raw td_receive shape: '@type', int64 as strings).",
+  "photo": {
+    "@type": "message", "id": 1048576, "chat_id": -1001234567890, "date": 1700000000, "edit_date": 0,
+    "is_outgoing": false, "is_pinned": false, "media_album_id": "0",
+    "sender_id": {"@type": "messageSenderChat", "chat_id": -1001234567890},
+    "content": {
+      "@type": "messagePhoto",
+      "photo": {
+        "@type": "photo", "has_stickers": false,
+        "sizes": [
+          {"@type": "photoSize", "type": "m", "width": 320, "height": 180, "progressive_sizes": [],
+           "photo": {"@type": "file", "id": 11, "size": 9000, "expected_size": 9000,
+                     "local": {"@type": "localFile", "path": "", "is_downloading_active": false, "is_downloading_completed": false, "downloaded_size": 0},
+                     "remote": {"@type": "remoteFile", "id": "AgACm", "unique_id": "AQADm", "is_uploading_active": false, "is_uploading_completed": true, "uploaded_size": 9000}}},
+          {"@type": "photoSize", "type": "y", "width": 1280, "height": 720, "progressive_sizes": [],
+           "photo": {"@type": "file", "id": 13, "size": 120000, "expected_size": 120000,
+                     "local": {"@type": "localFile", "path": "", "is_downloading_active": false, "is_downloading_completed": false, "downloaded_size": 0},
+                     "remote": {"@type": "remoteFile", "id": "AgACy", "unique_id": "AQADy", "is_uploading_active": false, "is_uploading_completed": true, "uploaded_size": 120000}}},
+          {"@type": "photoSize", "type": "x", "width": 800, "height": 450, "progressive_sizes": [],
+           "photo": {"@type": "file", "id": 12, "size": 60000, "expected_size": 60000,
+                     "local": {"@type": "localFile", "path": "", "is_downloading_active": false, "is_downloading_completed": false, "downloaded_size": 0},
+                     "remote": {"@type": "remoteFile", "id": "AgACx", "unique_id": "AQADx", "is_uploading_active": false, "is_uploading_completed": true, "uploaded_size": 60000}}}
+        ]
+      },
+      "caption": {"@type": "formattedText", "text": "Cover", "entities": []},
+      "show_caption_above_media": false, "has_spoiler": false, "is_secret": false
+    }
+  },
+  "video": {
+    "@type": "message", "id": 2097152, "chat_id": -1001234567890, "date": 1700000100, "edit_date": 1700000200,
+    "is_pinned": true, "media_album_id": "0",
+    "content": {
+      "@type": "messageVideo",
+      "video": {
+        "@type": "video", "duration": 1834, "width": 1920, "height": 1080,
+        "file_name": "Episodio 01 - Abertura.mkv", "mime_type": "video/x-matroska",
+        "has_stickers": false, "supports_streaming": true,
+        "video": {"@type": "file", "id": 21, "size": 0, "expected_size": 734003200,
+                  "local": {"@type": "localFile", "path": "", "is_downloading_active": false, "is_downloading_completed": false, "downloaded_size": 0},
+                  "remote": {"@type": "remoteFile", "id": "BAACv", "unique_id": "AgADv21", "is_uploading_active": false, "is_uploading_completed": true, "uploaded_size": 0}}
+      },
+      "alternative_videos": [], "storyboards": [], "start_timestamp": 0,
+      "caption": {"@type": "formattedText", "text": "Episódio 01 - Praia #F001",
+                  "entities": [{"@type": "textEntity", "offset": 20, "length": 5, "type": {"@type": "textEntityTypeHashtag"}}]},
+      "show_caption_above_media": false, "has_spoiler": false, "is_secret": false
+    }
+  },
+  "document_split": {
+    "@type": "message", "id": 3145728, "chat_id": -1001234567890, "date": 1700000300, "edit_date": 0,
+    "is_pinned": false, "media_album_id": "0",
+    "content": {
+      "@type": "messageDocument",
+      "document": {
+        "@type": "document", "file_name": "Album Completo.7z.001", "mime_type": "application/octet-stream",
+        "document": {"@type": "file", "id": 31, "size": 2147483648, "expected_size": 2147483648,
+                     "local": {"@type": "localFile", "path": "", "is_downloading_active": false, "is_downloading_completed": false, "downloaded_size": 0},
+                     "remote": {"@type": "remoteFile", "id": "BQACd", "unique_id": "AgADd31", "is_uploading_active": false, "is_uploading_completed": true, "uploaded_size": 2147483648}}
+      },
+      "caption": {"@type": "formattedText", "text": "", "entities": []}
+    }
+  },
+  "document_long_ext": {
+    "@type": "message", "id": 3145729, "chat_id": -1001234567890, "date": 1700000301,
+    "content": {
+      "@type": "messageDocument",
+      "document": {
+        "@type": "document", "file_name": "notes.markdown", "mime_type": "application/pdf",
+        "document": {"@type": "file", "id": 32, "size": 1000, "expected_size": 1000,
+                     "remote": {"@type": "remoteFile", "id": "x", "unique_id": "AgADd32"}}
+      },
+      "caption": {"@type": "formattedText", "text": "", "entities": []}
+    }
+  },
+  "audio": {
+    "@type": "message", "id": 4194304, "chat_id": -1001234567890, "date": 1700000400, "media_album_id": "0",
+    "content": {
+      "@type": "messageAudio",
+      "audio": {
+        "@type": "audio", "duration": 245, "title": "Track", "performer": "Artist",
+        "file_name": "track01.mp3", "mime_type": "audio/mpeg", "external_album_covers": [],
+        "audio": {"@type": "file", "id": 41, "size": 3921000, "expected_size": 3921000,
+                  "local": {"@type": "localFile", "path": "", "is_downloading_active": false, "is_downloading_completed": false, "downloaded_size": 0},
+                  "remote": {"@type": "remoteFile", "id": "CQACa", "unique_id": "AgADa41", "is_uploading_active": false, "is_uploading_completed": true, "uploaded_size": 3921000}}
+      },
+      "caption": {"@type": "formattedText", "text": "Podcast ep. 1", "entities": []}
+    }
+  },
+  "sticker_tgs": {
+    "@type": "message", "id": 5242880, "chat_id": -1001234567890, "date": 1700000500,
+    "content": {
+      "@type": "messageSticker", "is_premium": false,
+      "sticker": {
+        "@type": "sticker", "id": "123", "set_id": "456", "width": 512, "height": 512, "emoji": "😀",
+        "format": {"@type": "stickerFormatTgs"},
+        "full_type": {"@type": "stickerFullTypeRegular"},
+        "sticker": {"@type": "file", "id": 51, "size": 20000, "expected_size": 20000,
+                    "remote": {"@type": "remoteFile", "id": "CAACs", "unique_id": "AgADs51"}}
+      }
+    }
+  },
+  "sticker_webp": {
+    "@type": "message", "id": 5242881, "chat_id": -1001234567890, "date": 1700000501,
+    "content": {
+      "@type": "messageSticker", "is_premium": false,
+      "sticker": {
+        "@type": "sticker", "id": "124", "set_id": "456", "width": 512, "height": 512, "emoji": "👍",
+        "format": {"@type": "stickerFormatWebp"},
+        "sticker": {"@type": "file", "id": 52, "size": 15000, "expected_size": 15000,
+                    "remote": {"@type": "remoteFile", "id": "CAACt", "unique_id": "AgADs52"}}
+      }
+    }
+  },
+  "text_links": {
+    "@type": "message", "id": 6291456, "chat_id": -1001234567890, "date": 1700000600, "edit_date": 0,
+    "is_pinned": true, "media_album_id": "0",
+    "content": {
+      "@type": "messageText",
+      "text": {
+        "@type": "formattedText",
+        "text": "📚 Índice\nCena 1\nCena 2\nhttps://t.me/c/1234567890/42 #viagem",
+        "entities": [
+          {"@type": "textEntity", "offset": 0, "length": 2, "type": {"@type": "textEntityTypeBold"}},
+          {"@type": "textEntity", "offset": 10, "length": 6, "type": {"@type": "textEntityTypeTextUrl", "url": "https://t.me/c/1234567890/7"}},
+          {"@type": "textEntity", "offset": 17, "length": 6, "type": {"@type": "textEntityTypeTextUrl", "url": "https://t.me/c/1234567890/9"}},
+          {"@type": "textEntity", "offset": 24, "length": 28, "type": {"@type": "textEntityTypeUrl"}},
+          {"@type": "textEntity", "offset": 53, "length": 7, "type": {"@type": "textEntityTypeHashtag"}},
+          {"@type": "textEntity", "offset": 0, "length": 1, "type": {"@type": "textEntityTypeMentionName", "user_id": 99}}
+        ]
+      },
+      "link_preview_options": {"@type": "linkPreviewOptions", "is_disabled": true}
+    }
+  },
+  "album_1": {
+    "@type": "message", "id": 7340032, "chat_id": -1001234567890, "date": 1700000700,
+    "media_album_id": "13584763523617281", "is_pinned": false,
+    "content": {
+      "@type": "messageVideo",
+      "video": {"@type": "video", "duration": 60, "width": 1280, "height": 720, "file_name": "", "mime_type": "video/mp4",
+                "video": {"@type": "file", "id": 71, "size": 5000000, "expected_size": 5000000,
+                          "remote": {"@type": "remoteFile", "id": "v71", "unique_id": "AgADv71"}}},
+      "caption": {"@type": "formattedText", "text": "Album caption", "entities": []}
+    }
+  },
+  "album_2": {
+    "@type": "message", "id": 8388608, "chat_id": -1001234567890, "date": 1700000700,
+    "media_album_id": "13584763523617281",
+    "content": {
+      "@type": "messageVideo",
+      "video": {"@type": "video", "duration": 61, "width": 1280, "height": 720, "file_name": "clip.mov", "mime_type": "video/quicktime",
+                "video": {"@type": "file", "id": 72, "size": 5100000, "expected_size": 5100000,
+                          "remote": {"@type": "remoteFile", "id": "v72", "unique_id": "AgADv72"}}},
+      "caption": {"@type": "formattedText", "text": "", "entities": []}
+    }
+  },
+  "reply_same_chat": {
+    "@type": "message", "id": 9437184, "chat_id": -1001234567890, "date": 1700000800,
+    "reply_to": {"@type": "messageReplyToMessage", "chat_id": -1001234567890, "message_id": 6291456, "checklist_task_id": 0},
+    "content": {
+      "@type": "messageDocument",
+      "document": {"@type": "document", "file_name": "slides.pdf", "mime_type": "application/pdf",
+                   "document": {"@type": "file", "id": 91, "size": 800000, "expected_size": 800000,
+                                "remote": {"@type": "remoteFile", "id": "d91", "unique_id": "AgADd91"}}},
+      "caption": {"@type": "formattedText", "text": "Slides", "entities": []}
+    }
+  },
+  "reply_other_chat": {
+    "@type": "message", "id": 9437185, "chat_id": -1001234567890, "date": 1700000801,
+    "reply_to": {"@type": "messageReplyToMessage", "chat_id": -1009999999999, "message_id": 555, "checklist_task_id": 0},
+    "content": {"@type": "messageText", "text": {"@type": "formattedText", "text": "external reply", "entities": []}}
+  },
+  "forum_topic": {
+    "@type": "message", "id": 10485760, "chat_id": -1005555555555, "date": 1700000900,
+    "topic_id": {"@type": "messageTopicForum", "forum_topic_id": 7},
+    "content": {
+      "@type": "messageAnimation",
+      "animation": {"@type": "animation", "duration": 4, "width": 320, "height": 240, "file_name": "funny.mp4", "mime_type": "video/mp4",
+                    "animation": {"@type": "file", "id": 101, "size": 250000, "expected_size": 250000,
+                                  "remote": {"@type": "remoteFile", "id": "a101", "unique_id": "AgADa101"}}},
+      "caption": {"@type": "formattedText", "text": "", "entities": []}
+    }
+  },
+  "thread_topic": {
+    "@type": "message", "id": 10485761, "chat_id": -1005555555555, "date": 1700000901,
+    "topic_id": {"@type": "messageTopicThread", "message_thread_id": 10485000},
+    "content": {"@type": "messageText", "text": {"@type": "formattedText", "text": "in a thread", "entities": []}}
+  },
+  "forwarded_channel": {
+    "@type": "message", "id": 11534336, "chat_id": -1001234567890, "date": 1700001000,
+    "forward_info": {
+      "@type": "messageForwardInfo",
+      "origin": {"@type": "messageOriginChannel", "chat_id": -1007777777777, "message_id": 4194304, "author_signature": ""},
+      "date": 1690000000, "public_service_announcement_type": ""
+    },
+    "content": {
+      "@type": "messageVoiceNote",
+      "voice_note": {"@type": "voiceNote", "duration": 12, "waveform": "", "mime_type": "audio/ogg",
+                     "voice": {"@type": "file", "id": 111, "size": 40000, "expected_size": 40000,
+                               "remote": {"@type": "remoteFile", "id": "vn111", "unique_id": "AgADvn111"}}},
+      "caption": {"@type": "formattedText", "text": "", "entities": []},
+      "is_listened": false
+    }
+  },
+  "forwarded_hidden_user": {
+    "@type": "message", "id": 11534337, "chat_id": -1001234567890, "date": 1700001001,
+    "forward_info": {
+      "@type": "messageForwardInfo",
+      "origin": {"@type": "messageOriginHiddenUser", "sender_name": "Maria Silva"},
+      "date": 1690000001, "public_service_announcement_type": ""
+    },
+    "content": {"@type": "messageText", "text": {"@type": "formattedText", "text": "fwd", "entities": []}}
+  },
+  "forwarded_user_with_source": {
+    "@type": "message", "id": 11534338, "chat_id": -1001234567890, "date": 1700001002,
+    "forward_info": {
+      "@type": "messageForwardInfo",
+      "origin": {"@type": "messageOriginUser", "sender_user_id": 424242},
+      "source": {"@type": "forwardSource", "chat_id": -1008888888888, "message_id": 3145728,
+                 "sender_name": "", "date": 1690000002, "is_outgoing": false},
+      "date": 1690000002, "public_service_announcement_type": ""
+    },
+    "content": {"@type": "messageText", "text": {"@type": "formattedText", "text": "fwd2", "entities": []}}
+  },
+  "buttons": {
+    "@type": "message", "id": 12582912, "chat_id": -1001234567890, "date": 1700001100,
+    "content": {"@type": "messageText", "text": {"@type": "formattedText", "text": "Season 2 ➡", "entities": []}},
+    "reply_markup": {
+      "@type": "replyMarkupInlineKeyboard",
+      "rows": [
+        [
+          {"@type": "inlineKeyboardButton", "text": "Previous", "icon_custom_emoji_id": "0",
+           "type": {"@type": "inlineKeyboardButtonTypeUrl", "url": "https://t.me/c/1234567890/100"}},
+          {"@type": "inlineKeyboardButton", "text": "Vote",
+           "type": {"@type": "inlineKeyboardButtonTypeCallback", "data": "AQID"}}
+        ],
+        [
+          {"@type": "inlineKeyboardButton", "text": "Next episode ➡",
+           "type": {"@type": "inlineKeyboardButtonTypeUrl", "url": "https://t.me/mychannel/120"}}
+        ]
+      ]
+    }
+  },
+  "keyboard_markup": {
+    "@type": "message", "id": 12582913, "chat_id": -1001234567890, "date": 1700001101,
+    "content": {"@type": "messageText", "text": {"@type": "formattedText", "text": "bot keyboard", "entities": []}},
+    "reply_markup": {"@type": "replyMarkupShowKeyboard", "rows": [[{"@type": "keyboardButton", "text": "Hi"}]]}
+  },
+  "video_note": {
+    "@type": "message", "id": 13631488, "chat_id": -1001234567890, "date": 1700001200,
+    "content": {
+      "@type": "messageVideoNote",
+      "video_note": {"@type": "videoNote", "duration": 30, "length": 384,
+                     "video": {"@type": "file", "id": 131, "size": 0, "expected_size": 1500000,
+                               "remote": {"@type": "remoteFile", "id": "vnote", "unique_id": "AgADvnote"}}},
+      "is_viewed": false, "is_secret": false
+    }
+  },
+  "poll": {
+    "@type": "message", "id": 14680064, "chat_id": -1001234567890, "date": 1700001300,
+    "content": {"@type": "messagePoll", "poll": {"@type": "poll", "id": "1"}}
+  },
+  "minimal": {"@type": "message", "id": 15728640}
+}

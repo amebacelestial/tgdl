@@ -1,0 +1,9 @@
+# Credentials: tgdl also reads a config.json placed here (see docs/configuration.md). Never commit it.
+/config.json
+
+# OS and editors
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

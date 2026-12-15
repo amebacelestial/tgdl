@@ -1,0 +1,29 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1009876543210,
+  "title": "Photo Club",
+  "is_forum": true,
+  "topics": {"1": "General", "11": "Landscapes", "22": "Portraits"},
+  "pinned_ids": []
+ },
+ "messages": [
+  {"id": 1048576, "chat_id": -1009876543210, "date": 1704067200, "text": "Welcome to the group!"},
+  {"id": 2097152, "chat_id": -1009876543210, "date": 1704067300, "text": "Album 1 - Coast", "topic_id": 11},
+  {"id": 3145728, "chat_id": -1009876543210, "date": 1704067400, "text": "",
+   "media": {"kind": "video", "file_id": 1, "unique_id": "AQAD1", "size": 1000, "ext": "mp4", "mime_type": "video/mp4", "file_name": "intro.mp4", "duration": 60},
+   "content_type": "messageVideo", "album_id": 555, "topic_id": 11},
+  {"id": 4194304, "chat_id": -1009876543210, "date": 1704067400, "text": "Episode 1 - Harbour",
+   "media": {"kind": "video", "file_id": 2, "unique_id": "AQAD2", "size": 1000, "ext": "mp4", "mime_type": "video/mp4", "file_name": "harbour.mp4", "duration": 60},
+   "content_type": "messageVideo", "album_id": 555, "topic_id": 11},
+  {"id": 5242880, "chat_id": -1009876543210, "date": 1704067500, "text": "Lighting basics",
+   "media": {"kind": "document", "file_id": 3, "unique_id": "AQAD3", "size": 1000, "ext": "pdf", "mime_type": "application/pdf", "file_name": "lighting.pdf", "duration": null},
+   "content_type": "messageDocument", "topic_id": 22},
+  {"id": 6291456, "chat_id": -1009876543210, "date": 1704067600, "text": "Rules",
+   "media": {"kind": "photo", "file_id": 4, "unique_id": "AQAD4", "size": 1000, "ext": "jpg", "mime_type": "image/jpeg", "file_name": null, "duration": null},
+   "content_type": "messagePhoto", "topic_id": 1},
+  {"id": 7340032, "chat_id": -1009876543210, "date": 1704067700, "text": "Old export",
+   "media": {"kind": "document", "file_id": 5, "unique_id": "AQAD5", "size": 1000, "ext": "zip", "mime_type": "application/zip", "file_name": "old.zip", "duration": null},
+   "content_type": "messageDocument", "topic_id": 33}
+ ]
+}

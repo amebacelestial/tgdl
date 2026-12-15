@@ -1,0 +1,212 @@
+{
+ "auto": [
+  {
+   "id": 3145728,
+   "path": "SemModulo/01. Apresentação do canal.mp4"
+  },
+  {
+   "id": 5242880,
+   "path": "Boas-vindas e apresentação/01. Boas-vindas!.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "Boas-vindas e apresentação/02. Afinando o violão em casa.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "Boas-vindas e apresentação/material/guia-afinacao.pdf"
+  },
+  {
+   "id": 9437184,
+   "path": "Músicas e letras/01. Letras e entonação.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "Músicas e letras/02. Ritmos clássicos e modernos.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "Músicas e letras/11534336.jpg"
+  },
+  {
+   "id": 13631488,
+   "path": "Arranjos de cordas/01. Faixa 3 vozviolão básico.mp4"
+  },
+  {
+   "id": 14680064,
+   "path": "Arranjos de cordas/02. Cordas e percussão.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "Arranjos de cordas/material/partituras-cordas.pdf"
+  },
+  {
+   "id": 17825792,
+   "path": "Material extra gravações de ensaio/material/ensaio.pdf"
+  },
+  {
+   "id": 18874368,
+   "path": "Material extra gravações de ensaio/01. Ensaio geral.mp4"
+  },
+  {
+   "id": 20971520,
+   "path": "Canções/01. Canções de ninar.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "Canções/02. Canções de roda.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "Projeto final Show ao vivo/01. Show ao vivo — parte 1.mp4"
+  },
+  {
+   "id": 25165824,
+   "path": "Projeto final Show ao vivo/material/show-ao-vivo.zip"
+  },
+  {
+   "id": 27262976,
+   "path": "Bônus/01. Dicas de palco.mp4"
+  }
+ ],
+ "linear": [
+  {
+   "id": 3145728,
+   "path": "_downloads/0001. Apresentação do canal.mp4"
+  },
+  {
+   "id": 5242880,
+   "path": "_downloads/0002. Boas-vindas!.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "_downloads/0003. Afinando o violão em casa.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_downloads/0004.pdf"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0005. Letras e entonação.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0006. Ritmos clássicos e modernos.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0007. Tabela de acordes.jpg"
+  },
+  {
+   "id": 13631488,
+   "path": "_downloads/0008. Faixa 3 vozviolão básico.mp4"
+  },
+  {
+   "id": 14680064,
+   "path": "_downloads/0009. Cordas e percussão.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_downloads/0010. Lista de partituras.pdf"
+  },
+  {
+   "id": 17825792,
+   "path": "_downloads/0011.pdf"
+  },
+  {
+   "id": 18874368,
+   "path": "_downloads/0012. Ensaio geral.mp4"
+  },
+  {
+   "id": 20971520,
+   "path": "_downloads/0013. 01. Canções de ninar.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "_downloads/0014. 02. Canções de roda.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "_downloads/0015. Show ao vivo — parte 1.mp4"
+  },
+  {
+   "id": 25165824,
+   "path": "_downloads/0016. Faixas-mestre.zip"
+  },
+  {
+   "id": 27262976,
+   "path": "_downloads/0017. Dicas de palco.mp4"
+  }
+ ],
+ "mirror": [
+  {
+   "id": 3145728,
+   "path": "_mirror/3145728.mp4"
+  },
+  {
+   "id": 5242880,
+   "path": "_mirror/5242880.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "_mirror/6291456.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_mirror/guia-afinacao.pdf"
+  },
+  {
+   "id": 9437184,
+   "path": "_mirror/9437184.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_mirror/10485760.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_mirror/11534336.jpg"
+  },
+  {
+   "id": 13631488,
+   "path": "_mirror/13631488.mp4"
+  },
+  {
+   "id": 14680064,
+   "path": "_mirror/14680064.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_mirror/partituras-cordas.pdf"
+  },
+  {
+   "id": 17825792,
+   "path": "_mirror/ensaio.pdf"
+  },
+  {
+   "id": 18874368,
+   "path": "_mirror/18874368.mp4"
+  },
+  {
+   "id": 20971520,
+   "path": "_mirror/20971520.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "_mirror/22020096.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "_mirror/24117248.mp4"
+  },
+  {
+   "id": 25165824,
+   "path": "_mirror/show-ao-vivo.zip"
+  },
+  {
+   "id": 27262976,
+   "path": "_mirror/27262976.mp4"
+  }
+ ]
+}

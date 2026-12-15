@@ -1,0 +1,63 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1009876543210,
+  "title": "Clube de Música Clássica",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [1048576]
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1009876543210,
+   "date": 1700000000,
+   "text": "Índice do canal\n= Álbum 1 – Introdução\n= Álbum 2 – Ópera",
+   "content_type": "messageText",
+   "is_pinned": true
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1009876543210,
+   "date": 1700000100,
+   "text": "Faixa 01 - Serenata em violões acústicos",
+   "media": {"kind": "video", "file_id": 11, "unique_id": "AgADMDE", "size": 1000, "ext": "mp4",
+             "mime_type": "video/mp4", "file_name": "faixa01.mp4", "duration": 600},
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1009876543210,
+   "date": 1700000200,
+   "text": "Faixa 02 – Músicas e cânticos",
+   "media": {"kind": "video", "file_id": 12, "unique_id": "AgADMDI", "size": 2000, "ext": "mp4",
+             "mime_type": "video/mp4", "file_name": null, "duration": 700},
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1009876543210,
+   "date": 1700000300,
+   "text": "Letras das canções (versão de estúdio)",
+   "media": {"kind": "document", "file_id": 13, "unique_id": "AgADMDM", "size": 500, "ext": "pdf",
+             "mime_type": "application/pdf", "file_name": "letras_estudio.pdf", "duration": null},
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1009876543210,
+   "date": 1700000400,
+   "text": "Aviso: a live de sexta será sobre gravações históricas e violões acústicos.",
+   "content_type": "messageText"
+  },
+  {
+   "id": 6291456,
+   "chat_id": -1009876543210,
+   "date": 1700000500,
+   "text": "",
+   "media": {"kind": "photo", "file_id": 14, "unique_id": "AgADMDQ", "size": 300, "ext": "jpg",
+             "mime_type": "image/jpeg", "file_name": null, "duration": null},
+   "content_type": "messagePhoto"
+  }
+ ]
+}

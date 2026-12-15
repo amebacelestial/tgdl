@@ -1,0 +1,176 @@
+{
+ "auto": [
+  {
+   "id": 2097152,
+   "path": "_downloads/0001. Vídeo inaugural.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_downloads/0002.mp4"
+  },
+  {
+   "id": 4194304,
+   "path": "_downloads/0003. Foto do grupo 📸.jpg"
+  },
+  {
+   "id": 5242880,
+   "path": "_downloads/0004.pdf"
+  },
+  {
+   "id": 6291456,
+   "path": "_downloads/0005. Podcast 1.mp3"
+  },
+  {
+   "id": 7340032,
+   "path": "_downloads/0006.ogg"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0007.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0008.webp"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0009. GIF engraçado.mp4"
+  },
+  {
+   "id": 12582912,
+   "path": "_downloads/0010. 🙂.mp4"
+  },
+  {
+   "id": 13631488,
+   "path": "_downloads/0011. 1. Primeiro vídeo revisão.mp4"
+  },
+  {
+   "id": 14680064,
+   "path": "_downloads/0012. Vídeo2 final.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_downloads/0013.mp4"
+  },
+  {
+   "id": 16777216,
+   "path": "_downloads/0014. Anotações do vídeo.txt"
+  }
+ ],
+ "linear": [
+  {
+   "id": 2097152,
+   "path": "_downloads/0001. Vídeo inaugural.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_downloads/0002.mp4"
+  },
+  {
+   "id": 4194304,
+   "path": "_downloads/0003. Foto do grupo 📸.jpg"
+  },
+  {
+   "id": 5242880,
+   "path": "_downloads/0004.pdf"
+  },
+  {
+   "id": 6291456,
+   "path": "_downloads/0005. Podcast 1.mp3"
+  },
+  {
+   "id": 7340032,
+   "path": "_downloads/0006.ogg"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0007.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0008.webp"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0009. GIF engraçado.mp4"
+  },
+  {
+   "id": 12582912,
+   "path": "_downloads/0010. 🙂.mp4"
+  },
+  {
+   "id": 13631488,
+   "path": "_downloads/0011. 1. Primeiro vídeo revisão.mp4"
+  },
+  {
+   "id": 14680064,
+   "path": "_downloads/0012. Vídeo2 final.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_downloads/0013.mp4"
+  },
+  {
+   "id": 16777216,
+   "path": "_downloads/0014. Anotações do vídeo.txt"
+  }
+ ],
+ "mirror": [
+  {
+   "id": 2097152,
+   "path": "_mirror/video-inaugural.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_mirror/3145728.mp4"
+  },
+  {
+   "id": 4194304,
+   "path": "_mirror/4194304.jpg"
+  },
+  {
+   "id": 5242880,
+   "path": "_mirror/Agenda.pdf"
+  },
+  {
+   "id": 6291456,
+   "path": "_mirror/podcast-01.mp3"
+  },
+  {
+   "id": 7340032,
+   "path": "_mirror/7340032.ogg"
+  },
+  {
+   "id": 9437184,
+   "path": "_mirror/9437184.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_mirror/10485760.webp"
+  },
+  {
+   "id": 11534336,
+   "path": "_mirror/engracado.mp4"
+  },
+  {
+   "id": 12582912,
+   "path": "_mirror/12582912.mp4"
+  },
+  {
+   "id": 13631488,
+   "path": "_mirror/13631488.mp4"
+  },
+  {
+   "id": 14680064,
+   "path": "_mirror/14680064.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_mirror/15728640.mp4"
+  },
+  {
+   "id": 16777216,
+   "path": "_mirror/notas.txt"
+  }
+ ]
+}

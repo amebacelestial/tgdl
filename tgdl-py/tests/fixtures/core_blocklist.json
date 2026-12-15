@@ -1,0 +1,366 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001987654321,
+  "title": "Música em Casa",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [],
+  "usernames": [],
+  "tag_index": {}
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1001987654321,
+   "date": 1700000060,
+   "text": "Seja bem-vindo! Siga a ordem abaixo 👇",
+   "content_type": "messageText"
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1001987654321,
+   "date": 1700000120,
+   "text": "📖 CONTEÚDO DA SÉRIE\n\n#A01 • Boas-vindas e apresentação\n#A02 • Músicas e letras (2ª edição)\n#A03 · Arranjos de cordas\n#A04 > Canções\n#A05 • Projeto final: Show ao vivo\n#A06 • Bônus ✨",
+   "content_type": "messageText"
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1001987654321,
+   "date": 1700000180,
+   "text": "Apresentação do canal",
+   "media": {
+    "kind": "video",
+    "file_id": 1001,
+    "unique_id": "AgADuq01001",
+    "size": 1137137,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1001987654321,
+   "date": 1700000240,
+   "text": "#A01",
+   "content_type": "messageText"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001987654321,
+   "date": 1700000300,
+   "text": "Boas-vindas! #A01",
+   "media": {
+    "kind": "video",
+    "file_id": 1002,
+    "unique_id": "AgADuq01002",
+    "size": 1137274,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 6291456,
+   "chat_id": -1001987654321,
+   "date": 1700000360,
+   "text": "Afinando o violão em casa",
+   "media": {
+    "kind": "video",
+    "file_id": 1003,
+    "unique_id": "AgADuq01003",
+    "size": 1137411,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 7340032,
+   "chat_id": -1001987654321,
+   "date": 1700000420,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 1004,
+    "unique_id": "AgADuq01004",
+    "size": 1137548,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "guia-afinacao.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 8388608,
+   "chat_id": -1001987654321,
+   "date": 1700000480,
+   "text": "#A02 Começando com as letras",
+   "content_type": "messageText"
+  },
+  {
+   "id": 9437184,
+   "chat_id": -1001987654321,
+   "date": 1700000540,
+   "text": "Letras e entonação",
+   "media": {
+    "kind": "video",
+    "file_id": 1005,
+    "unique_id": "AgADuq01005",
+    "size": 1137685,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 10485760,
+   "chat_id": -1001987654321,
+   "date": 1700000600,
+   "text": "Ritmos clássicos e modernos",
+   "media": {
+    "kind": "video",
+    "file_id": 1006,
+    "unique_id": "AgADuq01006",
+    "size": 1137822,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001987654321,
+   "date": 1700000660,
+   "text": "Tabela de acordes",
+   "media": {
+    "kind": "photo",
+    "file_id": 1007,
+    "unique_id": "AgADuq01007",
+    "size": 1137959,
+    "ext": "jpg",
+    "mime_type": "image/jpeg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messagePhoto"
+  },
+  {
+   "id": 12582912,
+   "chat_id": -1001987654321,
+   "date": 1700000720,
+   "text": "#A03",
+   "content_type": "messageText"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001987654321,
+   "date": 1700000780,
+   "text": "Faixa 3: voz/violão <básico> ✅",
+   "media": {
+    "kind": "video",
+    "file_id": 1008,
+    "unique_id": "AgADuq01008",
+    "size": 1138096,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 14680064,
+   "chat_id": -1001987654321,
+   "date": 1700000840,
+   "text": "Cordas e percussão",
+   "media": {
+    "kind": "video",
+    "file_id": 1009,
+    "unique_id": "AgADuq01009",
+    "size": 1138233,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001987654321,
+   "date": 1700000900,
+   "text": "Lista de partituras",
+   "media": {
+    "kind": "document",
+    "file_id": 1010,
+    "unique_id": "AgADuq01010",
+    "size": 1138370,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "partituras-cordas.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 16777216,
+   "chat_id": -1001987654321,
+   "date": 1700000960,
+   "text": "#B01\nMaterial extra: gravações de ensaio",
+   "content_type": "messageText"
+  },
+  {
+   "id": 17825792,
+   "chat_id": -1001987654321,
+   "date": 1700001020,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 1011,
+    "unique_id": "AgADuq01011",
+    "size": 1138507,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "ensaio.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 18874368,
+   "chat_id": -1001987654321,
+   "date": 1700001080,
+   "text": "Ensaio geral",
+   "media": {
+    "kind": "video",
+    "file_id": 1012,
+    "unique_id": "AgADuq01012",
+    "size": 1138644,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 19922944,
+   "chat_id": -1001987654321,
+   "date": 1700001140,
+   "text": "#A04",
+   "content_type": "messageText"
+  },
+  {
+   "id": 20971520,
+   "chat_id": -1001987654321,
+   "date": 1700001200,
+   "text": "01. Canções de ninar",
+   "media": {
+    "kind": "video",
+    "file_id": 1013,
+    "unique_id": "AgADuq01013",
+    "size": 1138781,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 22020096,
+   "chat_id": -1001987654321,
+   "date": 1700001260,
+   "text": "02. Canções de roda",
+   "media": {
+    "kind": "video",
+    "file_id": 1014,
+    "unique_id": "AgADuq01014",
+    "size": 1138918,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 23068672,
+   "chat_id": -1001987654321,
+   "date": 1700001320,
+   "text": "#A05",
+   "content_type": "messageText"
+  },
+  {
+   "id": 24117248,
+   "chat_id": -1001987654321,
+   "date": 1700001380,
+   "text": "Show ao vivo — parte 1",
+   "media": {
+    "kind": "video",
+    "file_id": 1015,
+    "unique_id": "AgADuq01015",
+    "size": 1139055,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 25165824,
+   "chat_id": -1001987654321,
+   "date": 1700001440,
+   "text": "Faixas-mestre",
+   "media": {
+    "kind": "document",
+    "file_id": 1016,
+    "unique_id": "AgADuq01016",
+    "size": 1139192,
+    "ext": "zip",
+    "mime_type": null,
+    "file_name": "show-ao-vivo.zip",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 26214400,
+   "chat_id": -1001987654321,
+   "date": 1700001500,
+   "text": "#A06",
+   "content_type": "messageText"
+  },
+  {
+   "id": 27262976,
+   "chat_id": -1001987654321,
+   "date": 1700001560,
+   "text": "Dicas de palco 💡",
+   "media": {
+    "kind": "video",
+    "file_id": 1017,
+    "unique_id": "AgADuq01017",
+    "size": 1139329,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  }
+ ]
+}

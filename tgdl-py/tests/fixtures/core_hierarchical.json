@@ -1,0 +1,629 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001987654321,
+  "title": "Diário de Viagem — Série Completa",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [
+   2097152
+  ],
+  "usernames": [],
+  "tag_index": {}
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1001987654321,
+   "date": 1700000060,
+   "text": "Bem-vindos ao diário de viagem! 🚀 Leiam o menu abaixo.",
+   "content_type": "messageText"
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1001987654321,
+   "date": 1700000120,
+   "text": "⚠️ Atenção ⚠️\n\nClique aqui para ver o Menu de navegação.\nUtilize as # para navegar entre os conteúdos.\n\nSumário:\nArquivos\n#Doc001\n\n= 01 Cidades históricas e vilarejos litorâneos\n#F001 #F002 #F003 #F004\n== Excursões guiadas\n#F005 #F006 #F007\n\n= 02 Gastronomia típica (parte 1)\n#F008 #F009 #F010 #F011 #F012\n== Lista de restaurantes\n#F013 #F014",
+   "content_type": "messageText"
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1001987654321,
+   "date": 1700000180,
+   "text": "⬇️⬇️",
+   "content_type": "messageText"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1001987654321,
+   "date": 1700000240,
+   "text": "= 03 Trilhas: caminhadas na serra\n#F015 #F016 #F017\n== Cachoeiras & mirantes\n#F018 #F019 #F020\n== Rotas do planalto\n#F021 #F022\n\n= 04 Festivais\n#F023 #F024 #F025 #F026\n== Celebrações de inverno\n#F027 #F028 #F029 #F030",
+   "content_type": "messageText"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001987654321,
+   "date": 1700000300,
+   "text": "Boa viagem a todos! 📚",
+   "content_type": "messageText"
+  },
+  {
+   "id": 6291456,
+   "chat_id": -1001987654321,
+   "date": 1700000360,
+   "text": "Episódio 01 - Praia do Farol #F001",
+   "media": {
+    "kind": "video",
+    "file_id": 1001,
+    "unique_id": "AgADuq01001",
+    "size": 1137137,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "farol.mp4",
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 7340032,
+   "chat_id": -1001987654321,
+   "date": 1700000420,
+   "text": "#F002 Resumo em PDF",
+   "media": {
+    "kind": "document",
+    "file_id": 1002,
+    "unique_id": "AgADuq01002",
+    "size": 1137274,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "Resumo - Cidades históricas.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 8388608,
+   "chat_id": -1001987654321,
+   "date": 1700000480,
+   "text": "01. Rua das Flores #F003",
+   "media": {
+    "kind": "video",
+    "file_id": 1003,
+    "unique_id": "AgADuq01003",
+    "size": 1137411,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 9437184,
+   "chat_id": -1001987654321,
+   "date": 1700000540,
+   "text": "🎬 Vila Alta-Baixa | parte 2 #F004",
+   "media": {
+    "kind": "video",
+    "file_id": 1004,
+    "unique_id": "AgADuq01004",
+    "size": 1137548,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 10485760,
+   "chat_id": -1001987654321,
+   "date": 1700000600,
+   "text": "#F005 Excursão 1",
+   "media": {
+    "kind": "video",
+    "file_id": 1005,
+    "unique_id": "AgADuq01005",
+    "size": 1137685,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001987654321,
+   "date": 1700000660,
+   "text": "#F006",
+   "media": {
+    "kind": "document",
+    "file_id": 1006,
+    "unique_id": "AgADuq01006",
+    "size": 1137822,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "lista-excursoes-01.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 12582912,
+   "chat_id": -1001987654321,
+   "date": 1700000720,
+   "text": "Roteiro: paradas 1 a 5 #F007",
+   "media": {
+    "kind": "video",
+    "file_id": 1007,
+    "unique_id": "AgADuq01007",
+    "size": 1137959,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "roteiro-1-5.mp4",
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001987654321,
+   "date": 1700000780,
+   "text": "#Doc001",
+   "media": {
+    "kind": "document",
+    "file_id": 1008,
+    "unique_id": "AgADuq01008",
+    "size": 1138096,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "Guia completo.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 14680064,
+   "chat_id": -1001987654321,
+   "date": 1700000840,
+   "text": "Introdução à gastronomia #F008",
+   "media": {
+    "kind": "video",
+    "file_id": 1009,
+    "unique_id": "AgADuq01009",
+    "size": 1138233,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001987654321,
+   "date": 1700000900,
+   "text": "Feiras e mercados ⚡ #F009",
+   "media": {
+    "kind": "video",
+    "file_id": 1010,
+    "unique_id": "AgADuq01010",
+    "size": 1138370,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 16777216,
+   "chat_id": -1001987654321,
+   "date": 1700000960,
+   "text": "Pratos do litoral #F010\nNeste episódio veremos os pratos do litoral.",
+   "media": {
+    "kind": "video",
+    "file_id": 1011,
+    "unique_id": "AgADuq01011",
+    "size": 1138507,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 17825792,
+   "chat_id": -1001987654321,
+   "date": 1700001020,
+   "text": "Mapa da cidade 🧠 #F011",
+   "media": {
+    "kind": "photo",
+    "file_id": 1012,
+    "unique_id": "AgADuq01012",
+    "size": 1138644,
+    "ext": "jpg",
+    "mime_type": "image/jpeg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messagePhoto"
+  },
+  {
+   "id": 18874368,
+   "chat_id": -1001987654321,
+   "date": 1700001080,
+   "text": "#F012",
+   "media": {
+    "kind": "document",
+    "file_id": 1013,
+    "unique_id": "AgADuq01013",
+    "size": 1138781,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "Litoral - cardápio.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 19922944,
+   "chat_id": -1001987654321,
+   "date": 1700001140,
+   "text": "Restaurantes do litoral #F013",
+   "media": {
+    "kind": "video",
+    "file_id": 1014,
+    "unique_id": "AgADuq01014",
+    "size": 1138918,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 20971520,
+   "chat_id": -1001987654321,
+   "date": 1700001200,
+   "text": "#F014",
+   "media": {
+    "kind": "video",
+    "file_id": 1015,
+    "unique_id": "AgADuq01015",
+    "size": 1139055,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 22020096,
+   "chat_id": -1001987654321,
+   "date": 1700001260,
+   "text": "Trilha do pico #F015",
+   "media": {
+    "kind": "video",
+    "file_id": 1016,
+    "unique_id": "AgADuq01016",
+    "size": 1139192,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 23068672,
+   "chat_id": -1001987654321,
+   "date": 1700001320,
+   "text": "Subida e descida #F016",
+   "media": {
+    "kind": "video",
+    "file_id": 1017,
+    "unique_id": "AgADuq01017",
+    "size": 1139329,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 24117248,
+   "chat_id": -1001987654321,
+   "date": 1700001380,
+   "text": "Acampamento #F017",
+   "media": {
+    "kind": "video",
+    "file_id": 1018,
+    "unique_id": "AgADuq01018",
+    "size": 1139466,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 25165824,
+   "chat_id": -1001987654321,
+   "date": 1700001440,
+   "text": "Repost: Subida e descida #F016",
+   "media": {
+    "kind": "video",
+    "file_id": 1017,
+    "unique_id": "AgADuq01017",
+    "size": 1139329,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 26214400,
+   "chat_id": -1001987654321,
+   "date": 1700001500,
+   "text": "Cachoeira grande #F018",
+   "media": {
+    "kind": "video",
+    "file_id": 1019,
+    "unique_id": "AgADuq01019",
+    "size": 1139603,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 27262976,
+   "chat_id": -1001987654321,
+   "date": 1700001560,
+   "text": "Cachoeira pequena #F019",
+   "media": {
+    "kind": "video",
+    "file_id": 1020,
+    "unique_id": "AgADuq01020",
+    "size": 1139740,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 28311552,
+   "chat_id": -1001987654321,
+   "date": 1700001620,
+   "text": "#F020",
+   "media": {
+    "kind": "document",
+    "file_id": 1021,
+    "unique_id": "AgADuq01021",
+    "size": 1139877,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "cachoeiras.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 29360128,
+   "chat_id": -1001987654321,
+   "date": 1700001680,
+   "text": "1ª Rota do planalto #F021",
+   "media": {
+    "kind": "video",
+    "file_id": 1022,
+    "unique_id": "AgADuq01022",
+    "size": 1140014,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 30408704,
+   "chat_id": -1001987654321,
+   "date": 1700001740,
+   "text": "2ª Rota do planalto #F022",
+   "media": {
+    "kind": "video",
+    "file_id": 1023,
+    "unique_id": "AgADuq01023",
+    "size": 1140151,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 31457280,
+   "chat_id": -1001987654321,
+   "date": 1700001800,
+   "text": "Episódio bônus #F099",
+   "media": {
+    "kind": "video",
+    "file_id": 1024,
+    "unique_id": "AgADuq01024",
+    "size": 1140288,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 32505856,
+   "chat_id": -1001987654321,
+   "date": 1700001860,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 1025,
+    "unique_id": "AgADuq01025",
+    "size": 1140425,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 33554432,
+   "chat_id": -1001987654321,
+   "date": 1700001920,
+   "text": "Festival de música #F023",
+   "media": {
+    "kind": "video",
+    "file_id": 1026,
+    "unique_id": "AgADuq01026",
+    "size": 1140562,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 34603008,
+   "chat_id": -1001987654321,
+   "date": 1700001980,
+   "text": "Podcast: resumo dos festivais #F024",
+   "media": {
+    "kind": "audio",
+    "file_id": 1027,
+    "unique_id": "AgADuq01027",
+    "size": 1140699,
+    "ext": "mp3",
+    "mime_type": "audio/mpeg",
+    "file_name": "resumo-festivais.mp3",
+    "duration": 600
+   },
+   "content_type": "messageAudio"
+  },
+  {
+   "id": 35651584,
+   "chat_id": -1001987654321,
+   "date": 1700002040,
+   "text": "2. Desfile de rua #F025",
+   "media": {
+    "kind": "video",
+    "file_id": 1028,
+    "unique_id": "AgADuq01028",
+    "size": 1140836,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 36700160,
+   "chat_id": -1001987654321,
+   "date": 1700002100,
+   "text": "#F026",
+   "media": {
+    "kind": "voice",
+    "file_id": 1029,
+    "unique_id": "AgADuq01029",
+    "size": 1140973,
+    "ext": "ogg",
+    "mime_type": "audio/ogg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVoiceNote"
+  },
+  {
+   "id": 37748736,
+   "chat_id": -1001987654321,
+   "date": 1700002160,
+   "text": "Festa da colheita #F027",
+   "media": {
+    "kind": "video",
+    "file_id": 1030,
+    "unique_id": "AgADuq01030",
+    "size": 1141110,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 38797312,
+   "chat_id": -1001987654321,
+   "date": 1700002220,
+   "text": "Noite de fogos #F028",
+   "media": {
+    "kind": "video",
+    "file_id": 1031,
+    "unique_id": "AgADuq01031",
+    "size": 1141247,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 39845888,
+   "chat_id": -1001987654321,
+   "date": 1700002280,
+   "text": "Fogueiras #F029",
+   "media": {
+    "kind": "video",
+    "file_id": 1032,
+    "unique_id": "AgADuq01032",
+    "size": 1141384,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 40894464,
+   "chat_id": -1001987654321,
+   "date": 1700002340,
+   "text": "#F030",
+   "media": {
+    "kind": "document",
+    "file_id": 1033,
+    "unique_id": "AgADuq01033",
+    "size": 1141521,
+    "ext": "zip",
+    "mime_type": null,
+    "file_name": "Fotos.zip",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  }
+ ]
+}

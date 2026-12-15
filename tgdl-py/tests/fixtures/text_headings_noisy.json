@@ -1,0 +1,490 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001234567890,
+  "title": "Diário de Viagem",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [],
+  "usernames": [],
+  "tag_index": {}
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1001234567890,
+   "date": 1700000060,
+   "text": "Sejam bem-vindos ao canal! Aqui vocês vão encontrar todos os vídeos da nossa viagem. Qualquer dúvida chamem no suporte.",
+   "content_type": "messageText"
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1001234567890,
+   "date": 1700000120,
+   "text": "📍 Parte 1\nLitoral",
+   "content_type": "messageText"
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1001234567890,
+   "date": 1700000180,
+   "text": "01 - Praias",
+   "content_type": "messageText"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1001234567890,
+   "date": 1700000240,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 20,
+    "unique_id": "AgAD000020",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001234567890,
+   "date": 1700000300,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 21,
+    "unique_id": "AgAD000021",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 6291456,
+   "chat_id": -1001234567890,
+   "date": 1700000360,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 22,
+    "unique_id": "AgAD000022",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_1_1.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 7340032,
+   "chat_id": -1001234567890,
+   "date": 1700000420,
+   "text": "02 - Mercados",
+   "content_type": "messageText"
+  },
+  {
+   "id": 8388608,
+   "chat_id": -1001234567890,
+   "date": 1700000480,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 23,
+    "unique_id": "AgAD000023",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 9437184,
+   "chat_id": -1001234567890,
+   "date": 1700000540,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 24,
+    "unique_id": "AgAD000024",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 10485760,
+   "chat_id": -1001234567890,
+   "date": 1700000600,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 25,
+    "unique_id": "AgAD000025",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_1_2.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001234567890,
+   "date": 1700000660,
+   "text": "ATENÇÃO",
+   "content_type": "messageText"
+  },
+  {
+   "id": 12582912,
+   "chat_id": -1001234567890,
+   "date": 1700000720,
+   "text": "Bom dia pessoal! Hoje teremos live às 20h para tirar dúvidas.",
+   "content_type": "messageText"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001234567890,
+   "date": 1700000780,
+   "text": "📍 Parte 2\nSertão",
+   "content_type": "messageText"
+  },
+  {
+   "id": 14680064,
+   "chat_id": -1001234567890,
+   "date": 1700000840,
+   "text": "01 - Vilas",
+   "content_type": "messageText"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001234567890,
+   "date": 1700000900,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 26,
+    "unique_id": "AgAD000026",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 16777216,
+   "chat_id": -1001234567890,
+   "date": 1700000960,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 27,
+    "unique_id": "AgAD000027",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 17825792,
+   "chat_id": -1001234567890,
+   "date": 1700001020,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 28,
+    "unique_id": "AgAD000028",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_2_1.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 18874368,
+   "chat_id": -1001234567890,
+   "date": 1700001080,
+   "text": "02 - Trilhas",
+   "content_type": "messageText"
+  },
+  {
+   "id": 19922944,
+   "chat_id": -1001234567890,
+   "date": 1700001140,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 29,
+    "unique_id": "AgAD000029",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 20971520,
+   "chat_id": -1001234567890,
+   "date": 1700001200,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 30,
+    "unique_id": "AgAD000030",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 22020096,
+   "chat_id": -1001234567890,
+   "date": 1700001260,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 31,
+    "unique_id": "AgAD000031",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_2_2.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 23068672,
+   "chat_id": -1001234567890,
+   "date": 1700001320,
+   "text": "03 - Mirantes",
+   "content_type": "messageText"
+  },
+  {
+   "id": 24117248,
+   "chat_id": -1001234567890,
+   "date": 1700001380,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 32,
+    "unique_id": "AgAD000032",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 25165824,
+   "chat_id": -1001234567890,
+   "date": 1700001440,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 33,
+    "unique_id": "AgAD000033",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 26214400,
+   "chat_id": -1001234567890,
+   "date": 1700001500,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 34,
+    "unique_id": "AgAD000034",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_2_3.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 27262976,
+   "chat_id": -1001234567890,
+   "date": 1700001560,
+   "text": "ATENÇÃO",
+   "content_type": "messageText"
+  },
+  {
+   "id": 28311552,
+   "chat_id": -1001234567890,
+   "date": 1700001620,
+   "text": "Bom dia pessoal! Hoje teremos live às 20h para tirar dúvidas.",
+   "content_type": "messageText"
+  },
+  {
+   "id": 29360128,
+   "chat_id": -1001234567890,
+   "date": 1700001680,
+   "text": "📍 Parte 3\nCidades",
+   "content_type": "messageText"
+  },
+  {
+   "id": 30408704,
+   "chat_id": -1001234567890,
+   "date": 1700001740,
+   "text": "01 - Museus",
+   "content_type": "messageText"
+  },
+  {
+   "id": 31457280,
+   "chat_id": -1001234567890,
+   "date": 1700001800,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 35,
+    "unique_id": "AgAD000035",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 32505856,
+   "chat_id": -1001234567890,
+   "date": 1700001860,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 36,
+    "unique_id": "AgAD000036",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 33554432,
+   "chat_id": -1001234567890,
+   "date": 1700001920,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 37,
+    "unique_id": "AgAD000037",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_3_1.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 34603008,
+   "chat_id": -1001234567890,
+   "date": 1700001980,
+   "text": "02 - Cafés",
+   "content_type": "messageText"
+  },
+  {
+   "id": 35651584,
+   "chat_id": -1001234567890,
+   "date": 1700002040,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 38,
+    "unique_id": "AgAD000038",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 36700160,
+   "chat_id": -1001234567890,
+   "date": 1700002100,
+   "text": "continuação",
+   "media": {
+    "kind": "video",
+    "file_id": 39,
+    "unique_id": "AgAD000039",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 37748736,
+   "chat_id": -1001234567890,
+   "date": 1700002160,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 40,
+    "unique_id": "AgAD000040",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "mapa_3_2.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 38797312,
+   "chat_id": -1001234567890,
+   "date": 1700002220,
+   "text": "ATENÇÃO",
+   "content_type": "messageText"
+  },
+  {
+   "id": 39845888,
+   "chat_id": -1001234567890,
+   "date": 1700002280,
+   "text": "Bom dia pessoal! Hoje teremos live às 20h para tirar dúvidas.",
+   "content_type": "messageText"
+  }
+ ]
+}

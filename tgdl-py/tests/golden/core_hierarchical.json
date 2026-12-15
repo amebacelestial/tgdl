@@ -1,0 +1,404 @@
+{
+ "auto": [
+  {
+   "id": 6291456,
+   "path": "01 Cidades históricas e vilarejos litorâneos/01. Episódio 01 - Praia do Farol.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "01 Cidades históricas e vilarejos litorâneos/material/Resumo - Cidades históricas.pdf"
+  },
+  {
+   "id": 8388608,
+   "path": "01 Cidades históricas e vilarejos litorâneos/02. Rua das Flores.mp4"
+  },
+  {
+   "id": 9437184,
+   "path": "01 Cidades históricas e vilarejos litorâneos/03. Vila Alta-Baixa parte 2.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "01 Cidades históricas e vilarejos litorâneos/Excursões guiadas/01. Excursão 1.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "01 Cidades históricas e vilarejos litorâneos/Excursões guiadas/material/lista-excursoes-01.pdf"
+  },
+  {
+   "id": 12582912,
+   "path": "01 Cidades históricas e vilarejos litorâneos/Excursões guiadas/02. Roteiro paradas 1 a 5.mp4"
+  },
+  {
+   "id": 13631488,
+   "path": "_extras/material/Guia completo.pdf"
+  },
+  {
+   "id": 14680064,
+   "path": "02 Gastronomia típica/01. Introdução à gastronomia.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "02 Gastronomia típica/02. Feiras e mercados ⚡.mp4"
+  },
+  {
+   "id": 16777216,
+   "path": "02 Gastronomia típica/03. Pratos do litoral.mp4"
+  },
+  {
+   "id": 17825792,
+   "path": "02 Gastronomia típica/17825792.jpg"
+  },
+  {
+   "id": 18874368,
+   "path": "02 Gastronomia típica/material/Litoral - cardápio.pdf"
+  },
+  {
+   "id": 19922944,
+   "path": "02 Gastronomia típica/Lista de restaurantes/01. Restaurantes do litoral.mp4"
+  },
+  {
+   "id": 20971520,
+   "path": "02 Gastronomia típica/Lista de restaurantes/02. Aula.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "03 Trilhas caminhadas na serra/01. Trilha do pico.mp4"
+  },
+  {
+   "id": 23068672,
+   "path": "03 Trilhas caminhadas na serra/02. Subida e descida.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "03 Trilhas caminhadas na serra/03. Acampamento.mp4"
+  },
+  {
+   "id": 26214400,
+   "path": "03 Trilhas caminhadas na serra/Cachoeiras & mirantes/01. Cachoeira grande.mp4"
+  },
+  {
+   "id": 27262976,
+   "path": "03 Trilhas caminhadas na serra/Cachoeiras & mirantes/02. Cachoeira pequena.mp4"
+  },
+  {
+   "id": 28311552,
+   "path": "03 Trilhas caminhadas na serra/Cachoeiras & mirantes/material/cachoeiras.pdf"
+  },
+  {
+   "id": 29360128,
+   "path": "03 Trilhas caminhadas na serra/Rotas do planalto/01. 1ª Rota do planalto.mp4"
+  },
+  {
+   "id": 30408704,
+   "path": "03 Trilhas caminhadas na serra/Rotas do planalto/02. 2ª Rota do planalto.mp4"
+  },
+  {
+   "id": 31457280,
+   "path": "_extras/01. Episódio bônus.mp4"
+  },
+  {
+   "id": 32505856,
+   "path": "_extras/02. Aula.mp4"
+  },
+  {
+   "id": 33554432,
+   "path": "04 Festivais/01. Festival de música.mp4"
+  },
+  {
+   "id": 34603008,
+   "path": "04 Festivais/material/resumo-festivais.mp3"
+  },
+  {
+   "id": 35651584,
+   "path": "04 Festivais/02. Desfile de rua.mp4"
+  },
+  {
+   "id": 36700160,
+   "path": "04 Festivais/material/36700160.ogg"
+  },
+  {
+   "id": 37748736,
+   "path": "04 Festivais/Celebrações de inverno/01. Festa da colheita.mp4"
+  },
+  {
+   "id": 38797312,
+   "path": "04 Festivais/Celebrações de inverno/02. Noite de fogos.mp4"
+  },
+  {
+   "id": 39845888,
+   "path": "04 Festivais/Celebrações de inverno/03. Fogueiras.mp4"
+  },
+  {
+   "id": 40894464,
+   "path": "04 Festivais/Celebrações de inverno/material/Fotos.zip"
+  }
+ ],
+ "linear": [
+  {
+   "id": 6291456,
+   "path": "_downloads/0001. Episódio 01 - Praia do Farol.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_downloads/0002. Resumo em PDF.pdf"
+  },
+  {
+   "id": 8388608,
+   "path": "_downloads/0003. 01. Rua das Flores.mp4"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0004. Vila Alta-Baixa parte 2.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0005. Excursão 1.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0006.pdf"
+  },
+  {
+   "id": 12582912,
+   "path": "_downloads/0007. Roteiro paradas 1 a 5.mp4"
+  },
+  {
+   "id": 13631488,
+   "path": "_downloads/0008.pdf"
+  },
+  {
+   "id": 14680064,
+   "path": "_downloads/0009. Introdução à gastronomia.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_downloads/0010. Feiras e mercados ⚡.mp4"
+  },
+  {
+   "id": 16777216,
+   "path": "_downloads/0011. Pratos do litoral.mp4"
+  },
+  {
+   "id": 17825792,
+   "path": "_downloads/0012. Mapa da cidade.jpg"
+  },
+  {
+   "id": 18874368,
+   "path": "_downloads/0013.pdf"
+  },
+  {
+   "id": 19922944,
+   "path": "_downloads/0014. Restaurantes do litoral.mp4"
+  },
+  {
+   "id": 20971520,
+   "path": "_downloads/0015.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "_downloads/0016. Trilha do pico.mp4"
+  },
+  {
+   "id": 23068672,
+   "path": "_downloads/0017. Subida e descida.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "_downloads/0018. Acampamento.mp4"
+  },
+  {
+   "id": 26214400,
+   "path": "_downloads/0019. Cachoeira grande.mp4"
+  },
+  {
+   "id": 27262976,
+   "path": "_downloads/0020. Cachoeira pequena.mp4"
+  },
+  {
+   "id": 28311552,
+   "path": "_downloads/0021.pdf"
+  },
+  {
+   "id": 29360128,
+   "path": "_downloads/0022. 1ª Rota do planalto.mp4"
+  },
+  {
+   "id": 30408704,
+   "path": "_downloads/0023. 2ª Rota do planalto.mp4"
+  },
+  {
+   "id": 31457280,
+   "path": "_downloads/0024. Episódio bônus.mp4"
+  },
+  {
+   "id": 32505856,
+   "path": "_downloads/0025.mp4"
+  },
+  {
+   "id": 33554432,
+   "path": "_downloads/0026. Festival de música.mp4"
+  },
+  {
+   "id": 34603008,
+   "path": "_downloads/0027. Podcast resumo dos festivais.mp3"
+  },
+  {
+   "id": 35651584,
+   "path": "_downloads/0028. 2. Desfile de rua.mp4"
+  },
+  {
+   "id": 36700160,
+   "path": "_downloads/0029.ogg"
+  },
+  {
+   "id": 37748736,
+   "path": "_downloads/0030. Festa da colheita.mp4"
+  },
+  {
+   "id": 38797312,
+   "path": "_downloads/0031. Noite de fogos.mp4"
+  },
+  {
+   "id": 39845888,
+   "path": "_downloads/0032. Fogueiras.mp4"
+  },
+  {
+   "id": 40894464,
+   "path": "_downloads/0033.zip"
+  }
+ ],
+ "mirror": [
+  {
+   "id": 6291456,
+   "path": "_mirror/farol.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_mirror/Resumo - Cidades históricas.pdf"
+  },
+  {
+   "id": 8388608,
+   "path": "_mirror/8388608.mp4"
+  },
+  {
+   "id": 9437184,
+   "path": "_mirror/9437184.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_mirror/10485760.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_mirror/lista-excursoes-01.pdf"
+  },
+  {
+   "id": 12582912,
+   "path": "_mirror/roteiro-1-5.mp4"
+  },
+  {
+   "id": 13631488,
+   "path": "_mirror/Guia completo.pdf"
+  },
+  {
+   "id": 14680064,
+   "path": "_mirror/14680064.mp4"
+  },
+  {
+   "id": 15728640,
+   "path": "_mirror/15728640.mp4"
+  },
+  {
+   "id": 16777216,
+   "path": "_mirror/16777216.mp4"
+  },
+  {
+   "id": 17825792,
+   "path": "_mirror/17825792.jpg"
+  },
+  {
+   "id": 18874368,
+   "path": "_mirror/Litoral - cardápio.pdf"
+  },
+  {
+   "id": 19922944,
+   "path": "_mirror/19922944.mp4"
+  },
+  {
+   "id": 20971520,
+   "path": "_mirror/20971520.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "_mirror/22020096.mp4"
+  },
+  {
+   "id": 23068672,
+   "path": "_mirror/23068672.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "_mirror/24117248.mp4"
+  },
+  {
+   "id": 26214400,
+   "path": "_mirror/26214400.mp4"
+  },
+  {
+   "id": 27262976,
+   "path": "_mirror/27262976.mp4"
+  },
+  {
+   "id": 28311552,
+   "path": "_mirror/cachoeiras.pdf"
+  },
+  {
+   "id": 29360128,
+   "path": "_mirror/29360128.mp4"
+  },
+  {
+   "id": 30408704,
+   "path": "_mirror/30408704.mp4"
+  },
+  {
+   "id": 31457280,
+   "path": "_mirror/31457280.mp4"
+  },
+  {
+   "id": 32505856,
+   "path": "_mirror/32505856.mp4"
+  },
+  {
+   "id": 33554432,
+   "path": "_mirror/33554432.mp4"
+  },
+  {
+   "id": 34603008,
+   "path": "_mirror/resumo-festivais.mp3"
+  },
+  {
+   "id": 35651584,
+   "path": "_mirror/35651584.mp4"
+  },
+  {
+   "id": 36700160,
+   "path": "_mirror/36700160.ogg"
+  },
+  {
+   "id": 37748736,
+   "path": "_mirror/37748736.mp4"
+  },
+  {
+   "id": 38797312,
+   "path": "_mirror/38797312.mp4"
+  },
+  {
+   "id": 39845888,
+   "path": "_mirror/39845888.mp4"
+  },
+  {
+   "id": 40894464,
+   "path": "_mirror/Fotos.zip"
+  }
+ ]
+}

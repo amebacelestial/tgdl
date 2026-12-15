@@ -1,0 +1,3 @@
+# Files are stored exactly as they are on disk (most are CRLF): no line-ending conversion,
+# so a fresh checkout or worktree is byte-identical to the working tree.
+* -text

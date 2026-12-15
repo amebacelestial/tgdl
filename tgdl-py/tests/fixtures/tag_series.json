@@ -1,0 +1,365 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001234567890,
+  "title": "Viagens — Série Completa",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [
+   2097152
+  ],
+  "usernames": [],
+  "tag_index": {
+   "doc001": [
+    2097152,
+    5242880
+   ],
+   "f001": [
+    2097152,
+    7340032
+   ],
+   "f002": [
+    2097152,
+    9437184
+   ],
+   "f003": [
+    2097152,
+    11534336
+   ],
+   "f004": [
+    2097152,
+    13631488
+   ],
+   "f005": [
+    4194304,
+    15728640
+   ],
+   "f006": [
+    4194304,
+    17825792
+   ],
+   "f007": [
+    4194304,
+    19922944,
+    22020096
+   ],
+   "f008": [
+    4194304
+   ],
+   "f009": [
+    4194304
+   ]
+  }
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "Bem-vindos à série de viagens! 🧭",
+   "content_type": "messageText"
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "⚠️ Atenção ⚠️\n\nUtilize as # para navegar entre os conteúdos.\n\nSumário:\nArquivos\n#Doc001\n\n= 01 Cidades históricas e vilarejos litorâneos\n#F001 #F002\n== Roteiros\n#F003 #F004",
+   "entities": [
+    {
+     "offset": 80,
+     "length": 7,
+     "type": "hashtag"
+    },
+    {
+     "offset": 136,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 142,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 160,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 166,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "content_type": "messageText",
+   "is_pinned": true
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "⬇️⬇️",
+   "content_type": "messageText"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "= 02 Estações de montanha\n#F005 #F006\n== Excursões\n#F007 #F008 #F009",
+   "entities": [
+    {
+     "offset": 26,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 32,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 51,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 57,
+     "length": 5,
+     "type": "hashtag"
+    },
+    {
+     "offset": 63,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "content_type": "messageText"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "#Doc001",
+   "entities": [
+    {
+     "offset": 0,
+     "length": 7,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "document",
+    "file_id": 6,
+    "unique_id": "U6",
+    "size": 1000000,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "Guia completo.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 7340032,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "🎬 Aula 01 - Praia do Farol #F001",
+   "entities": [
+    {
+     "offset": 28,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "video",
+    "file_id": 8,
+    "unique_id": "U8",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 9437184,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "#F002 Resumo em PDF",
+   "entities": [
+    {
+     "offset": 0,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "document",
+    "file_id": 10,
+    "unique_id": "U10",
+    "size": 1000000,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "Resumo - Cidades históricas.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "#F003\nRua das Flores",
+   "entities": [
+    {
+     "offset": 0,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "video",
+    "file_id": 12,
+    "unique_id": "U12",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "Ponte Velha #F004",
+   "entities": [
+    {
+     "offset": 12,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "video",
+    "file_id": 14,
+    "unique_id": "U14",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "Episódio 05 - Estação do vale",
+   "media": {
+    "kind": "video",
+    "file_id": 16,
+    "unique_id": "U16",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 17825792,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "Estação de inverno #F006",
+   "entities": [
+    {
+     "offset": 19,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "video",
+    "file_id": 18,
+    "unique_id": "U18",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 19922944,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "#F007",
+   "entities": [
+    {
+     "offset": 0,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "document",
+    "file_id": 20,
+    "unique_id": "U20",
+    "size": 1000000,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "lista-01.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 22020096,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "Passeios da lista 1 #F007",
+   "entities": [
+    {
+     "offset": 20,
+     "length": 5,
+     "type": "hashtag"
+    }
+   ],
+   "media": {
+    "kind": "video",
+    "file_id": 22,
+    "unique_id": "U22",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 24117248,
+   "chat_id": -1001234567890,
+   "date": 1700000000,
+   "text": "Encerramento",
+   "media": {
+    "kind": "video",
+    "file_id": 24,
+    "unique_id": "U24",
+    "size": 10000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideo"
+  }
+ ]
+}

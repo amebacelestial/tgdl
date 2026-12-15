@@ -1,0 +1,152 @@
+{
+ "auto": [
+  {
+   "id": 2097152,
+   "path": "Cozinha Básica/01. Utensílios.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "Cozinha Básica/02. Temperos.mp4"
+  },
+  {
+   "id": 4194304,
+   "path": "Cozinha Básica/material/tipos-de-farinha.pdf"
+  },
+  {
+   "id": 5242880,
+   "path": "Cozinha Básica/Pães/01. Pão de forma.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "Cozinha Básica/Pães/02. Fermentação natural.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "Cozinha Avançada/01. Massa folhada.mp4"
+  },
+  {
+   "id": 8388608,
+   "path": "Cozinha Avançada/02. Molhos.mp4"
+  },
+  {
+   "id": 9437184,
+   "path": "Cozinha Avançada/Decoração de bolos/01. Coberturas e recheios.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_extras/01. Glacê.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "Cozinha Avançada/Decoração de bolos/02. Confeitos.mp4"
+  },
+  {
+   "id": 12582912,
+   "path": "Cozinha Avançada/Decoração de bolos/material/receitas-finais.zip"
+  },
+  {
+   "id": 13631488,
+   "path": "_extras/02. Encerramento.mp4"
+  }
+ ],
+ "linear": [
+  {
+   "id": 2097152,
+   "path": "_downloads/0001. Utensílios.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_downloads/0002. Temperos.mp4"
+  },
+  {
+   "id": 4194304,
+   "path": "_downloads/0003.pdf"
+  },
+  {
+   "id": 5242880,
+   "path": "_downloads/0004. Pão de forma.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "_downloads/0005. Fermentação natural.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_downloads/0006. Massa folhada.mp4"
+  },
+  {
+   "id": 8388608,
+   "path": "_downloads/0007. Molhos.mp4"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0008. Coberturas e recheios.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0009. Glacê.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0010. Confeitos.mp4"
+  },
+  {
+   "id": 12582912,
+   "path": "_downloads/0011.zip"
+  },
+  {
+   "id": 13631488,
+   "path": "_downloads/0012. Encerramento.mp4"
+  }
+ ],
+ "mirror": [
+  {
+   "id": 2097152,
+   "path": "_mirror/2097152.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_mirror/3145728.mp4"
+  },
+  {
+   "id": 4194304,
+   "path": "_mirror/tipos-de-farinha.pdf"
+  },
+  {
+   "id": 5242880,
+   "path": "_mirror/5242880.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "_mirror/6291456.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_mirror/7340032.mp4"
+  },
+  {
+   "id": 8388608,
+   "path": "_mirror/8388608.mp4"
+  },
+  {
+   "id": 9437184,
+   "path": "_mirror/9437184.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_mirror/10485760.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_mirror/11534336.mp4"
+  },
+  {
+   "id": 12582912,
+   "path": "_mirror/receitas-finais.zip"
+  },
+  {
+   "id": 13631488,
+   "path": "_mirror/13631488.mp4"
+  }
+ ]
+}

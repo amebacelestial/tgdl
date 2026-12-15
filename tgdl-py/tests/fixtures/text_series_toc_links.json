@@ -1,0 +1,510 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001234567890,
+  "title": "Vida no Litoral",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [
+   5242880
+  ],
+  "usernames": [
+   "vidanolitoral"
+  ],
+  "tag_index": {}
+ },
+ "messages": [
+  {
+   "id": 2097152,
+   "chat_id": -1001234567890,
+   "date": 1700000120,
+   "text": "Capa da série Vida no Litoral",
+   "media": {
+    "kind": "photo",
+    "file_id": 1,
+    "unique_id": "AgAD000001",
+    "size": 150000,
+    "ext": "jpg",
+    "mime_type": "image/jpeg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messagePhoto"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001234567890,
+   "date": 1700000300,
+   "text": "📚📚 ÍNDICE DA SÉRIE 📚📚\n\n🧠 TEMPORADA 01 – Chegada\n▶️ Episódio 1 - Boas-vindas\n▶️ Episódio 2 - A casa nova\n▶️ Episódio 3 - Vizinhos e amigos\n\n🧠 TEMPORADA 02 – Estrada de terra\n▶️ Episódio 1 - Feira\n▶️ Episódio 2 - Barcos e redes\n▶️ Episódio 3 - Tempestade\n\n🧠 TEMPORADA 03 – Festa\n▶️ Episódio 1 - Preparando a festa\n▶️ Episódio 2 - Ensaio\n▶️ Episódio 3 - Fogos e despedida",
+   "entities": [
+    {
+     "offset": 56,
+     "length": 24,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/11"
+    },
+    {
+     "offset": 84,
+     "length": 24,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/14"
+    },
+    {
+     "offset": 112,
+     "length": 30,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/17"
+    },
+    {
+     "offset": 182,
+     "length": 18,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/22"
+    },
+    {
+     "offset": 204,
+     "length": 27,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/25"
+    },
+    {
+     "offset": 235,
+     "length": 23,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/28"
+    },
+    {
+     "offset": 287,
+     "length": 31,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/33"
+    },
+    {
+     "offset": 322,
+     "length": 19,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/36"
+    },
+    {
+     "offset": 345,
+     "length": 30,
+     "type": "textUrl",
+     "url": "https://t.me/c/1234567890/39"
+    }
+   ],
+   "content_type": "messageText",
+   "is_pinned": true
+  },
+  {
+   "id": 10485760,
+   "chat_id": -1001234567890,
+   "date": 1700000600,
+   "text": "🧠 TEMPORADA 01 – Chegada",
+   "content_type": "messageText"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001234567890,
+   "date": 1700000660,
+   "text": "Episódio 1 - Boas-vindas",
+   "content_type": "messageText"
+  },
+  {
+   "id": 12582912,
+   "chat_id": -1001234567890,
+   "date": 1700000720,
+   "text": "Temporada 1 - Episódio 1 - Boas-vindas",
+   "media": {
+    "kind": "video",
+    "file_id": 2,
+    "unique_id": "AgAD000002",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada1_episodio1.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001234567890,
+   "date": 1700000780,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 3,
+    "unique_id": "AgAD000003",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s1e1.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 14680064,
+   "chat_id": -1001234567890,
+   "date": 1700000840,
+   "text": "Episódio 2 - A casa nova",
+   "content_type": "messageText"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001234567890,
+   "date": 1700000900,
+   "text": "Temporada 1 - Episódio 2 - A casa nova",
+   "media": {
+    "kind": "video",
+    "file_id": 4,
+    "unique_id": "AgAD000004",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada1_episodio2.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 16777216,
+   "chat_id": -1001234567890,
+   "date": 1700000960,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 5,
+    "unique_id": "AgAD000005",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s1e2.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 17825792,
+   "chat_id": -1001234567890,
+   "date": 1700001020,
+   "text": "Episódio 3 - Vizinhos e amigos",
+   "content_type": "messageText"
+  },
+  {
+   "id": 18874368,
+   "chat_id": -1001234567890,
+   "date": 1700001080,
+   "text": "Temporada 1 - Episódio 3 - Vizinhos e amigos",
+   "media": {
+    "kind": "video",
+    "file_id": 6,
+    "unique_id": "AgAD000006",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada1_episodio3.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 19922944,
+   "chat_id": -1001234567890,
+   "date": 1700001140,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 7,
+    "unique_id": "AgAD000007",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s1e3.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 20971520,
+   "chat_id": -1001234567890,
+   "date": 1700001200,
+   "text": "Pessoal, não esqueçam de entrar no grupo da série: https://t.me/joinchat/ABCDEF — lá respondemos todas as perguntas sobre os episódios da temporada. Até a próxima!",
+   "content_type": "messageText"
+  },
+  {
+   "id": 22020096,
+   "chat_id": -1001234567890,
+   "date": 1700001260,
+   "text": "🧠 TEMPORADA 02 – Estrada de terra",
+   "content_type": "messageText"
+  },
+  {
+   "id": 23068672,
+   "chat_id": -1001234567890,
+   "date": 1700001320,
+   "text": "Episódio 1 - Feira",
+   "content_type": "messageText"
+  },
+  {
+   "id": 24117248,
+   "chat_id": -1001234567890,
+   "date": 1700001380,
+   "text": "Temporada 2 - Episódio 1 - Feira",
+   "media": {
+    "kind": "video",
+    "file_id": 8,
+    "unique_id": "AgAD000008",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada2_episodio1.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 25165824,
+   "chat_id": -1001234567890,
+   "date": 1700001440,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 9,
+    "unique_id": "AgAD000009",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s2e1.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 26214400,
+   "chat_id": -1001234567890,
+   "date": 1700001500,
+   "text": "Episódio 2 - Barcos e redes",
+   "content_type": "messageText"
+  },
+  {
+   "id": 27262976,
+   "chat_id": -1001234567890,
+   "date": 1700001560,
+   "text": "Temporada 2 - Episódio 2 - Barcos e redes",
+   "media": {
+    "kind": "video",
+    "file_id": 10,
+    "unique_id": "AgAD000010",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada2_episodio2.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 28311552,
+   "chat_id": -1001234567890,
+   "date": 1700001620,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 11,
+    "unique_id": "AgAD000011",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s2e2.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 29360128,
+   "chat_id": -1001234567890,
+   "date": 1700001680,
+   "text": "Episódio 3 - Tempestade",
+   "content_type": "messageText"
+  },
+  {
+   "id": 30408704,
+   "chat_id": -1001234567890,
+   "date": 1700001740,
+   "text": "Temporada 2 - Episódio 3 - Tempestade",
+   "media": {
+    "kind": "video",
+    "file_id": 12,
+    "unique_id": "AgAD000012",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada2_episodio3.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 31457280,
+   "chat_id": -1001234567890,
+   "date": 1700001800,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 13,
+    "unique_id": "AgAD000013",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s2e3.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 32505856,
+   "chat_id": -1001234567890,
+   "date": 1700001860,
+   "text": "Pessoal, não esqueçam de entrar no grupo da série: https://t.me/joinchat/ABCDEF — lá respondemos todas as perguntas sobre os episódios da temporada. Até a próxima!",
+   "content_type": "messageText"
+  },
+  {
+   "id": 33554432,
+   "chat_id": -1001234567890,
+   "date": 1700001920,
+   "text": "🧠 TEMPORADA 03 – Festa",
+   "content_type": "messageText"
+  },
+  {
+   "id": 34603008,
+   "chat_id": -1001234567890,
+   "date": 1700001980,
+   "text": "Episódio 1 - Preparando a festa",
+   "content_type": "messageText"
+  },
+  {
+   "id": 35651584,
+   "chat_id": -1001234567890,
+   "date": 1700002040,
+   "text": "Temporada 3 - Episódio 1 - Preparando a festa",
+   "media": {
+    "kind": "video",
+    "file_id": 14,
+    "unique_id": "AgAD000014",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada3_episodio1.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 36700160,
+   "chat_id": -1001234567890,
+   "date": 1700002100,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 15,
+    "unique_id": "AgAD000015",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s3e1.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 37748736,
+   "chat_id": -1001234567890,
+   "date": 1700002160,
+   "text": "Episódio 2 - Ensaio",
+   "content_type": "messageText"
+  },
+  {
+   "id": 38797312,
+   "chat_id": -1001234567890,
+   "date": 1700002220,
+   "text": "Temporada 3 - Episódio 2 - Ensaio",
+   "media": {
+    "kind": "video",
+    "file_id": 16,
+    "unique_id": "AgAD000016",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada3_episodio2.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 39845888,
+   "chat_id": -1001234567890,
+   "date": 1700002280,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 17,
+    "unique_id": "AgAD000017",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s3e2.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 40894464,
+   "chat_id": -1001234567890,
+   "date": 1700002340,
+   "text": "Episódio 3 - Fogos e despedida",
+   "content_type": "messageText"
+  },
+  {
+   "id": 41943040,
+   "chat_id": -1001234567890,
+   "date": 1700002400,
+   "text": "Temporada 3 - Episódio 3 - Fogos e despedida",
+   "media": {
+    "kind": "video",
+    "file_id": 18,
+    "unique_id": "AgAD000018",
+    "size": 50000000,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "temporada3_episodio3.mp4",
+    "duration": 900
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 42991616,
+   "chat_id": -1001234567890,
+   "date": 1700002460,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 19,
+    "unique_id": "AgAD000019",
+    "size": 2000000,
+    "ext": "pdf",
+    "mime_type": "application/pdf",
+    "file_name": "material_s3e3.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 44040192,
+   "chat_id": -1001234567890,
+   "date": 1700002520,
+   "text": "Pessoal, não esqueçam de entrar no grupo da série: https://t.me/joinchat/ABCDEF — lá respondemos todas as perguntas sobre os episódios da temporada. Até a próxima!",
+   "content_type": "messageText"
+  }
+ ]
+}

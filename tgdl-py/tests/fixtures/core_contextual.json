@@ -1,0 +1,335 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001987654321,
+  "title": "Fotografia Básica",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [],
+  "usernames": [],
+  "tag_index": {}
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1001987654321,
+   "date": 1700000060,
+   "text": "Canal de Fotografia 📐",
+   "content_type": "messageText"
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1001987654321,
+   "date": 1700000120,
+   "text": "Boas-vindas ao canal",
+   "media": {
+    "kind": "video",
+    "file_id": 1001,
+    "unique_id": "AgADuq01001",
+    "size": 1137137,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1001987654321,
+   "date": 1700000180,
+   "text": "Cronograma",
+   "media": {
+    "kind": "photo",
+    "file_id": 1002,
+    "unique_id": "AgADuq01002",
+    "size": 1137274,
+    "ext": "jpg",
+    "mime_type": "image/jpeg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messagePhoto"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1001987654321,
+   "date": 1700000240,
+   "text": "📚 #M01 Álbum 1 – Paisagens",
+   "content_type": "messageText"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001987654321,
+   "date": 1700000300,
+   "text": "Episódio 1: O que é uma paisagem?",
+   "media": {
+    "kind": "video",
+    "file_id": 1003,
+    "unique_id": "AgADuq01003",
+    "size": 1137411,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 6291456,
+   "chat_id": -1001987654321,
+   "date": 1700000360,
+   "text": "02. Composição com paisagens",
+   "media": {
+    "kind": "video",
+    "file_id": 1004,
+    "unique_id": "AgADuq01004",
+    "size": 1137548,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 7340032,
+   "chat_id": -1001987654321,
+   "date": 1700000420,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 1005,
+    "unique_id": "AgADuq01005",
+    "size": 1137685,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "paisagens.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 8388608,
+   "chat_id": -1001987654321,
+   "date": 1700000480,
+   "text": "#M02\nÁlbum 2: Retratos",
+   "content_type": "messageText"
+  },
+  {
+   "id": 9437184,
+   "chat_id": -1001987654321,
+   "date": 1700000540,
+   "text": "Retrato de perfil 📈",
+   "media": {
+    "kind": "video",
+    "file_id": 1006,
+    "unique_id": "AgADuq01006",
+    "size": 1137822,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 10485760,
+   "chat_id": -1001987654321,
+   "date": 1700000600,
+   "text": "Retrato de grupo (parte 1)",
+   "media": {
+    "kind": "video",
+    "file_id": 1007,
+    "unique_id": "AgADuq01007",
+    "size": 1137959,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001987654321,
+   "date": 1700000660,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 1008,
+    "unique_id": "AgADuq01008",
+    "size": 1138096,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "retratos.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 12582912,
+   "chat_id": -1001987654321,
+   "date": 1700000720,
+   "text": "Resumo em áudio",
+   "media": {
+    "kind": "audio",
+    "file_id": 1009,
+    "unique_id": "AgADuq01009",
+    "size": 1138233,
+    "ext": "mp3",
+    "mime_type": "audio/mpeg",
+    "file_name": "resumo-retratos.mp3",
+    "duration": 600
+   },
+   "content_type": "messageAudio"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001987654321,
+   "date": 1700000780,
+   "text": "Lembrete: passeio na sexta!",
+   "content_type": "messageText"
+  },
+  {
+   "id": 14680064,
+   "chat_id": -1001987654321,
+   "date": 1700000840,
+   "text": "#M03",
+   "content_type": "messageText"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001987654321,
+   "date": 1700000900,
+   "text": "Natureza morta",
+   "media": {
+    "kind": "video",
+    "file_id": 1010,
+    "unique_id": "AgADuq01010",
+    "size": 1138370,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 16777216,
+   "chat_id": -1001987654321,
+   "date": 1700000960,
+   "text": "#M04 🔥🔥",
+   "content_type": "messageText"
+  },
+  {
+   "id": 17825792,
+   "chat_id": -1001987654321,
+   "date": 1700001020,
+   "text": "Arquitetura",
+   "media": {
+    "kind": "video",
+    "file_id": 1011,
+    "unique_id": "AgADuq01011",
+    "size": 1138507,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 18874368,
+   "chat_id": -1001987654321,
+   "date": 1700001080,
+   "text": "",
+   "media": {
+    "kind": "sticker",
+    "file_id": 1012,
+    "unique_id": "AgADuq01012",
+    "size": 1138644,
+    "ext": "webp",
+    "mime_type": "image/webp",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageSticker"
+  },
+  {
+   "id": 19922944,
+   "chat_id": -1001987654321,
+   "date": 1700001140,
+   "text": "Gráfico animado",
+   "media": {
+    "kind": "animation",
+    "file_id": 1013,
+    "unique_id": "AgADuq01013",
+    "size": 1138781,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "grafico-predios.mp4",
+    "duration": null
+   },
+   "content_type": "messageAnimation"
+  },
+  {
+   "id": 20971520,
+   "chat_id": -1001987654321,
+   "date": 1700001200,
+   "text": "#m05 Fotos noturnas",
+   "content_type": "messageText"
+  },
+  {
+   "id": 22020096,
+   "chat_id": -1001987654321,
+   "date": 1700001260,
+   "text": "Luzes da cidade",
+   "media": {
+    "kind": "video",
+    "file_id": 1014,
+    "unique_id": "AgADuq01014",
+    "size": 1138918,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 23068672,
+   "chat_id": -1001987654321,
+   "date": 1700001320,
+   "text": "🙂",
+   "media": {
+    "kind": "video",
+    "file_id": 1015,
+    "unique_id": "AgADuq01015",
+    "size": 1139055,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 24117248,
+   "chat_id": -1001987654321,
+   "date": 1700001380,
+   "text": "Longas \"exposições\" * / \\ |",
+   "media": {
+    "kind": "video",
+    "file_id": 1016,
+    "unique_id": "AgADuq01016",
+    "size": 1139192,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 8fc318c33..ec9d0909a 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -463,6 +463,7 @@ set(TDLIB_SOURCE_PART1
+   td/telegram/files/FileLoaderUtils.cpp
+   td/telegram/files/FileLoadManager.cpp
+   td/telegram/files/FileManager.cpp
++  td/telegram/files/FileRemotePartReader.cpp
+   td/telegram/files/FileStats.cpp
+   td/telegram/files/FileStatsWorker.cpp
+   td/telegram/files/FileType.cpp
+@@ -875,6 +876,7 @@ set(TDLIB_SOURCE_PART2
+   td/telegram/files/FileLoadManager.h
+   td/telegram/files/FileLocation.h
+   td/telegram/files/FileManager.h
++  td/telegram/files/FileRemotePartReader.h
+   td/telegram/files/FileSourceId.h
+   td/telegram/files/FileStats.h
+   td/telegram/files/FileStatsWorker.h
+diff --git a/td/generate/scheme/td_api.tl b/td/generate/scheme/td_api.tl
+index 9e0d8eb89..dfe2931d8 100644
+--- a/td/generate/scheme/td_api.tl
++++ b/td/generate/scheme/td_api.tl
+@@ -16089,6 +16089,14 @@ finishFileGeneration generation_id:int64 error:error = Ok;
+ //-Pass 0 to read all available data from the specified position
+ readFilePart file_id:int32 offset:int53 count:int53 = Data;
+ 
++//@description Reads a part of a file directly from the Telegram servers and returns the read bytes without storing them in the TDLib file cache.
++//-The method is intended to be used only if the file can't be stored in the local file system. Encrypted and web files aren't supported
++//@file_id Identifier of the file
++//@offset The offset from which to read the file; must be non-negative and divisible by 4096
++//@count Number of bytes to read; must be a power of two between 4096 and 1048576. The bytes from offset to offset + count - 1 must belong to the same 1048576-byte chunk of the file.
++//-Fewer bytes are returned if the end of the file is reached
++readFileRemotePart file_id:int32 offset:int53 count:int32 = Data;
++
+ //@description Deletes a file from the TDLib file cache @file_id Identifier of the file to delete
+ deleteFile file_id:int32 = Ok;
+ 
+diff --git a/td/telegram/Requests.cpp b/td/telegram/Requests.cpp
+index f4b7d7d67..6ba9a99cf 100644
+--- a/td/telegram/Requests.cpp
++++ b/td/telegram/Requests.cpp
+@@ -6872,6 +6872,12 @@ void Requests::on_request(uint64 id, const td_api::readFilePart &request) {
+                request.count_, 2, std::move(promise));
+ }
+ 
++void Requests::on_request(uint64 id, const td_api::readFileRemotePart &request) {
++  CREATE_DATA_REQUEST_PROMISE();
++  send_closure(td_->file_manager_actor_, &FileManager::read_remote_file_part, FileId(request.file_id_, 0),
++               request.offset_, request.count_, std::move(promise));
++}
++
+ void Requests::on_request(uint64 id, const td_api::deleteFile &request) {
+   CREATE_OK_REQUEST_PROMISE();
+   send_closure(td_->file_manager_actor_, &FileManager::delete_file, FileId(request.file_id_, 0), std::move(promise),
+diff --git a/td/telegram/Requests.h b/td/telegram/Requests.h
+index 0355b3498..667b18077 100644
+--- a/td/telegram/Requests.h
++++ b/td/telegram/Requests.h
+@@ -1370,6 +1370,8 @@ class Requests {
+ 
+   void on_request(uint64 id, const td_api::readFilePart &request);
+ 
++  void on_request(uint64 id, const td_api::readFileRemotePart &request);
++
+   void on_request(uint64 id, const td_api::deleteFile &request);
+ 
+   void on_request(uint64 id, const td_api::addFileToDownloads &request);
+diff --git a/td/telegram/files/FileManager.cpp b/td/telegram/files/FileManager.cpp
+index 9d0e7e24d..e719aa791 100644
+--- a/td/telegram/files/FileManager.cpp
++++ b/td/telegram/files/FileManager.cpp
+@@ -1330,6 +1330,8 @@ void FileManager::init_actor() {
+       context_->create_reference());
+   file_generate_manager_ = create_actor_on_scheduler<FileGenerateManager>(
+       "FileGenerateManager", G()->get_slow_net_scheduler_id(), context_->create_reference());
++  file_remote_part_reader_ = create_actor_on_scheduler<FileRemotePartReader>(
++      "FileRemotePartReader", G()->get_slow_net_scheduler_id(), actor_id(this), context_->create_reference());
+ }
+ 
+ FileManager::~FileManager() {
+@@ -2913,6 +2915,101 @@ void FileManager::read_file_part(FileId file_id, int64 offset, int64 count, int
+                std::move(read_file_part_promise));
+ }
+ 
++void FileManager::read_remote_file_part(FileId file_id, int64 offset, int32 count, Promise<string> promise) {
++  TRY_STATUS_PROMISE(promise, G()->close_status());
++
++  if (!file_id.is_valid()) {
++    return promise.set_error(400, "File identifier is invalid");
++  }
++  auto node = get_sync_file_node(file_id);
++  if (!node) {
++    return promise.set_error(400, "File not found");
++  }
++
++  // restrictions of upload.getFile without the flag "precise"
++  constexpr int32 MIN_PART_SIZE = 1 << 12;
++  constexpr int32 MAX_PART_SIZE = 1 << 20;
++  if (offset < 0 || offset % MIN_PART_SIZE != 0) {
++    return promise.set_error(400, "Parameter offset must be non-negative and divisible by 4096");
++  }
++  if (count < MIN_PART_SIZE || count > MAX_PART_SIZE || (count & (count - 1)) != 0) {
++    return promise.set_error(400, "Parameter count must be a power of two between 4096 and 1048576");
++  }
++  if (offset / MAX_PART_SIZE != (offset + count - 1) / MAX_PART_SIZE) {
++    return promise.set_error(400, "The requested part must belong to a single 1048576-byte chunk of the file");
++  }
++
++  auto file_view = FileView(node);
++  const auto *full_remote_location = file_view.get_full_remote_location();
++  if (full_remote_location == nullptr) {
++    return promise.set_error(400, "File isn't available on the server");
++  }
++  if (full_remote_location->is_web()) {
++    return promise.set_error(400, "Web files can't be read by parts from the server");
++  }
++  if (file_view.is_encrypted() || full_remote_location->is_encrypted_any() || !file_view.encryption_key().empty()) {
++    // the server stores only ciphertext of such files; returning it as file content would be wrong
++    return promise.set_error(400, "Encrypted files can't be read by parts from the server");
++  }
++  if (full_remote_location->get_dc_id().is_empty()) {
++    return promise.set_error(400, "File isn't available on the server");
++  }
++
++  auto size = file_view.size();
++  if (size > 0 && offset >= size) {
++    return promise.set_value(string());
++  }
++
++  send_closure(file_remote_part_reader_, &FileRemotePartReader::read_part, file_id, *full_remote_location, offset,
++               count, std::move(promise));
++}
++
++void FileManager::repair_remote_file_part_file_reference(FileId file_id, string bad_file_reference,
++                                                         Promise<FullRemoteFileLocation> promise) {
++  TRY_STATUS_PROMISE(promise, G()->close_status());
++
++  auto node = get_sync_file_node(file_id);
++  if (!node) {
++    return promise.set_error(400, "File not found");
++  }
++  if (!bad_file_reference.empty()) {
++    // does nothing if the file reference has already been replaced with a newer one
++    delete_file_reference(file_id, bad_file_reference);
++  }
++
++  auto file_view = FileView(node);
++  const auto *full_remote_location = file_view.get_full_remote_location();
++  if (full_remote_location == nullptr) {
++    return promise.set_error(400, "File isn't available on the server");
++  }
++  if (full_remote_location->has_file_reference()) {
++    // the file reference has already been repaired by another request
++    return promise.set_value(FullRemoteFileLocation(*full_remote_location));
++  }
++
++  context_->repair_file_reference(
++      file_id, PromiseCreator::lambda([actor_id = actor_id(this), file_id,
++                                       promise = std::move(promise)](Result<Unit> result) mutable {
++        if (result.is_error()) {
++          return promise.set_error(result.move_as_error());
++        }
++        send_closure(actor_id, &FileManager::on_remote_file_part_file_reference_repaired, file_id,
++                     std::move(promise));
++      }));
++}
++
++void FileManager::on_remote_file_part_file_reference_repaired(FileId file_id,
++                                                              Promise<FullRemoteFileLocation> promise) {
++  TRY_STATUS_PROMISE(promise, G()->close_status());
++
++  auto file_view = get_file_view(file_id);
++  const auto *full_remote_location = file_view.empty() ? nullptr : file_view.get_full_remote_location();
++  if (full_remote_location == nullptr || !full_remote_location->has_file_reference()) {
++    return promise.set_error(400, "Can't read file part: have no valid file reference");
++  }
++  promise.set_value(FullRemoteFileLocation(*full_remote_location));
++}
++
+ void FileManager::delete_file(FileId file_id, Promise<Unit> promise, const char *source) {
+   LOG(INFO) << "Trying to delete file " << file_id << " from " << source;
+   auto node = get_sync_file_node(file_id);
+@@ -5413,6 +5510,7 @@ void FileManager::hangup() {
+   file_generate_manager_.reset();
+   file_download_manager_.reset();
+   file_upload_manager_.reset();
++  file_remote_part_reader_.reset();
+   while (!download_queries_.empty()) {
+     auto query_ids = download_queries_.ids();
+     for (auto query_id : query_ids) {
+diff --git a/td/telegram/files/FileManager.h b/td/telegram/files/FileManager.h
+index 74480d06a..ddae63e5c 100644
+--- a/td/telegram/files/FileManager.h
++++ b/td/telegram/files/FileManager.h
+@@ -15,6 +15,7 @@
+ #include "td/telegram/files/FileLoaderUtils.h"
+ #include "td/telegram/files/FileLoadManager.h"
+ #include "td/telegram/files/FileLocation.h"
++#include "td/telegram/files/FileRemotePartReader.h"
+ #include "td/telegram/files/FileSourceId.h"
+ #include "td/telegram/files/FileType.h"
+ #include "td/telegram/files/FileUploadId.h"
+@@ -559,6 +560,11 @@ class FileManager final : public Actor {
+ 
+   void read_file_part(FileId file_id, int64 offset, int64 count, int left_tries, Promise<string> promise);
+ 
++  void read_remote_file_part(FileId file_id, int64 offset, int32 count, Promise<string> promise);
++
++  void repair_remote_file_part_file_reference(FileId file_id, string bad_file_reference,
++                                              Promise<FullRemoteFileLocation> promise);
++
+   void delete_file(FileId file_id, Promise<Unit> promise, const char *source);
+ 
+   void external_file_generate_write_part(int64 generation_id, int64 offset, string data, Promise<> promise);
+@@ -903,6 +909,7 @@ class FileManager final : public Actor {
+   ActorOwn<FileLoadManager> file_load_manager_;
+   ActorOwn<FileUploadManager> file_upload_manager_;
+   ActorOwn<FileGenerateManager> file_generate_manager_;
++  ActorOwn<FileRemotePartReader> file_remote_part_reader_;
+ 
+   Container<DownloadQuery> download_queries_;
+   Container<GenerateQuery> generate_queries_;
+@@ -1024,6 +1031,8 @@ class FileManager final : public Actor {
+ 
+   static string extract_cover_file_reference(const telegram_api::InputMedia *input_media);
+ 
++  void on_remote_file_part_file_reference_repaired(FileId file_id, Promise<FullRemoteFileLocation> promise);
++
+   void hangup() final;
+   void tear_down() final;
+ 
+diff --git a/td/telegram/files/FileRemotePartReader.cpp b/td/telegram/files/FileRemotePartReader.cpp
+new file mode 100644
+index 000000000..11fb64e8b
+--- /dev/null
++++ b/td/telegram/files/FileRemotePartReader.cpp
+@@ -0,0 +1,184 @@
++//
++// Copyright the tdlib-stream authors 2026
++//
++// Distributed under the Boost Software License, Version 1.0. (See accompanying
++// file LICENSE_1_0.txt or copy at http://www.boost.org/LICENSE_1_0.txt)
++//
++#include "td/telegram/files/FileRemotePartReader.h"
++
++#include "td/telegram/FileReferenceManager.h"
++#include "td/telegram/files/FileManager.h"
++#include "td/telegram/files/FileType.h"
++#include "td/telegram/Global.h"
++#include "td/telegram/net/DcId.h"
++#include "td/telegram/net/NetQueryCreator.h"
++#include "td/telegram/net/NetQueryDispatcher.h"
++#include "td/telegram/telegram_api.h"
++
++#include "td/utils/buffer.h"
++#include "td/utils/logging.h"
++#include "td/utils/misc.h"
++
++namespace td {
++
++FileRemotePartReader::FileRemotePartReader(ActorId<FileManager> file_manager, ActorShared<> parent)
++    : file_manager_(std::move(file_manager)), parent_(std::move(parent)) {
++}
++
++void FileRemotePartReader::read_part(FileId file_id, FullRemoteFileLocation remote, int64 offset, int32 count,
++                                     Promise<string> promise) {
++  TRY_STATUS_PROMISE(promise, G()->close_status());
++
++  auto request_id = ++last_request_id_;
++  requests_.emplace(request_id,
++                    td::make_unique<Request>(file_id, std::move(remote), offset, count, std::move(promise)));
++  pending_request_ids_.push(request_id);
++  loop();
++}
++
++void FileRemotePartReader::loop() {
++  while (active_request_count_ < MAX_ACTIVE_REQUEST_COUNT && !pending_request_ids_.empty()) {
++    auto request_id = pending_request_ids_.pop();
++    auto it = requests_.find(request_id);
++    if (it == requests_.end()) {
++      continue;
++    }
++    it->second->is_active_ = true;
++    active_request_count_++;
++    send_query(request_id);
++  }
++}
++
++void FileRemotePartReader::send_query(uint64 request_id) {
++  auto it = requests_.find(request_id);
++  CHECK(it != requests_.end());
++  auto &request = *it->second;
++
++  if (!request.remote_.has_file_reference()) {
++    return repair_file_reference(request_id, string());
++  }
++
++  auto input_file_location = request.remote_.as_input_file_location();
++  if (input_file_location == nullptr) {
++    return finish_request(request_id, Status::Error(400, "File can't be read from the server"));
++  }
++
++  // cdn_supported must stay false: see the security model in the header
++  auto net_query = G()->net_query_creator().create(
++      telegram_api::upload_getFile(0, false, false, std::move(input_file_location), request.offset_, request.count_),
++      {}, request.remote_.get_dc_id(), NetQuery::Type::Download);
++  net_query->file_type_ = narrow_cast<int32>(request.remote_.file_type_);
++  request.has_net_query_ = true;
++  G()->net_query_dispatcher().dispatch_with_callback(std::move(net_query), actor_shared(this, request_id));
++}
++
++void FileRemotePartReader::repair_file_reference(uint64 request_id, string bad_file_reference) {
++  auto it = requests_.find(request_id);
++  CHECK(it != requests_.end());
++  auto &request = *it->second;
++
++  if (request.file_reference_repair_count_ >= MAX_FILE_REFERENCE_REPAIR_COUNT) {
++    return finish_request(request_id, Status::Error(400, "Can't read file part: have no valid file reference"));
++  }
++  request.file_reference_repair_count_++;
++
++  VLOG(file_references) << "Repair file reference of " << request.file_id_ << " to read a remote file part";
++  send_closure(file_manager_, &FileManager::repair_remote_file_part_file_reference, request.file_id_,
++               std::move(bad_file_reference),
++               PromiseCreator::lambda([actor_id = actor_id(this), request_id](Result<FullRemoteFileLocation> r_remote) {
++                 send_closure(actor_id, &FileRemotePartReader::on_file_reference_repaired, request_id,
++                              std::move(r_remote));
++               }));
++}
++
++void FileRemotePartReader::on_file_reference_repaired(uint64 request_id, Result<FullRemoteFileLocation> r_remote) {
++  auto it = requests_.find(request_id);
++  if (it == requests_.end()) {
++    return;
++  }
++  if (r_remote.is_error()) {
++    return finish_request(request_id, r_remote.move_as_error());
++  }
++  it->second->remote_ = r_remote.move_as_ok();
++  if (!it->second->remote_.has_file_reference()) {
++    return finish_request(request_id, Status::Error(400, "Can't read file part: have no valid file reference"));
++  }
++  send_query(request_id);
++}
++
++void FileRemotePartReader::on_result(NetQueryPtr net_query) {
++  auto request_id = get_link_token();
++  auto it = requests_.find(request_id);
++  if (it == requests_.end()) {
++    net_query->clear();
++    return;
++  }
++  auto &request = *it->second;
++  request.has_net_query_ = false;
++
++  if (net_query->is_error()) {
++    auto error = net_query->move_as_error();
++    if (FileReferenceManager::is_file_reference_error(error)) {
++      VLOG(file_references) << "Receive " << error << " for a remote part of " << request.file_id_;
++      return repair_file_reference(request_id, request.remote_.get_file_reference().str());
++    }
++    return finish_request(request_id, std::move(error));
++  }
++
++  auto r_file = fetch_result<telegram_api::upload_getFile>(std::move(net_query));
++  if (r_file.is_error()) {
++    return finish_request(request_id, r_file.move_as_error());
++  }
++  auto file_ptr = r_file.move_as_ok();
++  if (file_ptr->get_id() != telegram_api::upload_file::ID) {
++    // upload.fileCdnRedirect: CDN servers are untrusted and their data is never requested here
++    LOG(WARNING) << "Receive unexpected CDN redirect for a remote part of " << request.file_id_;
++    return finish_request(request_id, Status::Error(500, "Receive unsupported CDN redirect"));
++  }
++  auto file = move_tl_object_as<telegram_api::upload_file>(file_ptr);
++  if (file->bytes_.size() > static_cast<size_t>(request.count_)) {
++    return finish_request(request_id, Status::Error(500, "Receive more bytes than requested"));
++  }
++  finish_request(request_id, file->bytes_.as_slice().str());
++}
++
++void FileRemotePartReader::finish_request(uint64 request_id, Result<string> result) {
++  auto it = requests_.find(request_id);
++  if (it == requests_.end()) {
++    return;
++  }
++  auto request = std::move(it->second);
++  requests_.erase(it);
++  if (request->is_active_) {
++    CHECK(active_request_count_ > 0);
++    active_request_count_--;
++  }
++  request->promise_.set_result(std::move(result));
++
++  // start waiting requests from loop() instead of recursing from here
++  yield();
++}
++
++void FileRemotePartReader::hangup_shared() {
++  // a net query was destroyed without an answer
++  auto request_id = get_link_token();
++  auto it = requests_.find(request_id);
++  if (it != requests_.end() && it->second->has_net_query_) {
++    finish_request(request_id, Global::request_aborted_error());
++  }
++}
++
++void FileRemotePartReader::hangup() {
++  for (auto &it : requests_) {
++    it.second->promise_.set_error(Global::request_aborted_error());
++  }
++  requests_.clear();
++  active_request_count_ = 0;
++  stop();
++}
++
++void FileRemotePartReader::tear_down() {
++  parent_.reset();
++}
++
++}  // namespace td
+diff --git a/td/telegram/files/FileRemotePartReader.h b/td/telegram/files/FileRemotePartReader.h
+new file mode 100644
+index 000000000..2bce8ca7d
+--- /dev/null
++++ b/td/telegram/files/FileRemotePartReader.h
+@@ -0,0 +1,91 @@
++//
++// Copyright the tdlib-stream authors 2026
++//
++// Distributed under the Boost Software License, Version 1.0. (See accompanying
++// file LICENSE_1_0.txt or copy at http://www.boost.org/LICENSE_1_0.txt)
++//
++#pragma once
++
++#include "td/telegram/files/FileId.h"
++#include "td/telegram/files/FileLocation.h"
++#include "td/telegram/net/NetQuery.h"
++
++#include "td/actor/actor.h"
++
++#include "td/utils/common.h"
++#include "td/utils/FlatHashMap.h"
++#include "td/utils/Promise.h"
++#include "td/utils/Status.h"
++#include "td/utils/VectorQueue.h"
++
++namespace td {
++
++class FileManager;
++
++// Reads parts of remote files directly from the Telegram servers and returns the bytes to the
++// caller, without storing anything in the file cache (td_api::readFileRemotePart).
++//
++// Security model: every part is requested from the file's home datacenter over the usual
++// authenticated MTProto channel and CDN delivery is never negotiated (cdn_supported = false), exactly
++// as FileDownloader does for downloads that don't start at the beginning of a file. Data from CDN
++// servers must be checked against hashes received from the main datacenters before it can be
++// trusted; by never talking to CDN servers this class has no untrusted input to verify. If the
++// server answers with a CDN redirect anyway, the request fails.
++class FileRemotePartReader final : public NetQueryCallback {
++ public:
++  FileRemotePartReader(ActorId<FileManager> file_manager, ActorShared<> parent);
++
++  // The caller must have validated the parameters: remote is a non-web, non-encrypted location,
++  // offset and count satisfy the restrictions of upload.getFile.
++  void read_part(FileId file_id, FullRemoteFileLocation remote, int64 offset, int32 count, Promise<string> promise);
++
++ private:
++  // limits the number of simultaneous upload.getFile queries; other requests wait in a queue
++  static constexpr size_t MAX_ACTIVE_REQUEST_COUNT = 16;
++
++  // maximum number of file reference repairs per request
++  static constexpr int32 MAX_FILE_REFERENCE_REPAIR_COUNT = 2;
++
++  struct Request {
++    FileId file_id_;
++    FullRemoteFileLocation remote_;
++    int64 offset_ = 0;
++    int32 count_ = 0;
++    int32 file_reference_repair_count_ = 0;
++    bool is_active_ = false;
++    bool has_net_query_ = false;
++    Promise<string> promise_;
++
++    Request(FileId file_id, FullRemoteFileLocation &&remote, int64 offset, int32 count, Promise<string> &&promise)
++        : file_id_(file_id), remote_(std::move(remote)), offset_(offset), count_(count), promise_(std::move(promise)) {
++    }
++  };
++
++  ActorId<FileManager> file_manager_;
++  ActorShared<> parent_;
++
++  uint64 last_request_id_ = 0;
++  FlatHashMap<uint64, unique_ptr<Request>> requests_;
++  VectorQueue<uint64> pending_request_ids_;
++  size_t active_request_count_ = 0;
++
++  void send_query(uint64 request_id);
++
++  void repair_file_reference(uint64 request_id, string bad_file_reference);
++
++  void on_file_reference_repaired(uint64 request_id, Result<FullRemoteFileLocation> r_remote);
++
++  void finish_request(uint64 request_id, Result<string> result);
++
++  void on_result(NetQueryPtr net_query) final;
++
++  void loop() final;
++
++  void hangup_shared() final;
++
++  void hangup() final;
++
++  void tear_down() final;
++};
++
++}  // namespace td

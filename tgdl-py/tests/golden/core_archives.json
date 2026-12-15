@@ -1,0 +1,164 @@
+{
+ "auto": [
+  {
+   "id": 2097152,
+   "path": "Arquivos do álbum/material/Album Completo.7z.001"
+  },
+  {
+   "id": 3145728,
+   "path": "Arquivos do álbum/material/Album Completo.7z.002"
+  },
+  {
+   "id": 4194304,
+   "path": "Arquivos do álbum/material/Album Completo.7z.003"
+  },
+  {
+   "id": 5242880,
+   "path": "Arquivos do álbum/material/Projetos.part1.rar"
+  },
+  {
+   "id": 6291456,
+   "path": "Arquivos do álbum/material/Projetos.part2.rar"
+  },
+  {
+   "id": 8388608,
+   "path": "Backups antigos/material/backup.rar"
+  },
+  {
+   "id": 9437184,
+   "path": "Backups antigos/material/backup.r00"
+  },
+  {
+   "id": 10485760,
+   "path": "Backups antigos/material/backup.r01"
+  },
+  {
+   "id": 11534336,
+   "path": "Backups antigos/material/fontes.zip"
+  },
+  {
+   "id": 12582912,
+   "path": "Backups antigos/material/fontes.z01"
+  },
+  {
+   "id": 13631488,
+   "path": "Backups antigos/material/dataset.tar.gz"
+  },
+  {
+   "id": 14680064,
+   "path": "Backups antigos/material/imagem-disco.iso"
+  },
+  {
+   "id": 15728640,
+   "path": "Backups antigos/01. Como extrair os arquivos.mp4"
+  }
+ ],
+ "linear": [
+  {
+   "id": 2097152,
+   "path": "_downloads/0001. Parte 1.001"
+  },
+  {
+   "id": 3145728,
+   "path": "_downloads/0002. Parte 2.002"
+  },
+  {
+   "id": 4194304,
+   "path": "_downloads/0003. Parte 3.003"
+  },
+  {
+   "id": 5242880,
+   "path": "_downloads/0004.rar"
+  },
+  {
+   "id": 6291456,
+   "path": "_downloads/0005.rar"
+  },
+  {
+   "id": 8388608,
+   "path": "_downloads/0006.rar"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0007.r00"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0008.r01"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0009.zip"
+  },
+  {
+   "id": 12582912,
+   "path": "_downloads/0010.z01"
+  },
+  {
+   "id": 13631488,
+   "path": "_downloads/0011.gz"
+  },
+  {
+   "id": 14680064,
+   "path": "_downloads/0012.iso"
+  },
+  {
+   "id": 15728640,
+   "path": "_downloads/0013. Como extrair os arquivos.mp4"
+  }
+ ],
+ "mirror": [
+  {
+   "id": 2097152,
+   "path": "_mirror/Album Completo.7z.001"
+  },
+  {
+   "id": 3145728,
+   "path": "_mirror/Album Completo.7z.002"
+  },
+  {
+   "id": 4194304,
+   "path": "_mirror/Album Completo.7z.003"
+  },
+  {
+   "id": 5242880,
+   "path": "_mirror/Projetos.part1.rar"
+  },
+  {
+   "id": 6291456,
+   "path": "_mirror/Projetos.part2.rar"
+  },
+  {
+   "id": 8388608,
+   "path": "_mirror/backup.rar"
+  },
+  {
+   "id": 9437184,
+   "path": "_mirror/backup.r00"
+  },
+  {
+   "id": 10485760,
+   "path": "_mirror/backup.r01"
+  },
+  {
+   "id": 11534336,
+   "path": "_mirror/fontes.zip"
+  },
+  {
+   "id": 12582912,
+   "path": "_mirror/fontes.z01"
+  },
+  {
+   "id": 13631488,
+   "path": "_mirror/dataset.tar.gz"
+  },
+  {
+   "id": 14680064,
+   "path": "_mirror/imagem-disco.iso"
+  },
+  {
+   "id": 15728640,
+   "path": "_mirror/15728640.mp4"
+  }
+ ]
+}

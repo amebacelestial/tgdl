@@ -1,0 +1,266 @@
+{
+ "format": "tgdl-channel-dump/1",
+ "info": {
+  "chat_id": -1001987654321,
+  "title": "Avisos e Vídeos Avulsos",
+  "is_forum": false,
+  "topics": {},
+  "pinned_ids": [],
+  "usernames": [],
+  "tag_index": {}
+ },
+ "messages": [
+  {
+   "id": 1048576,
+   "chat_id": -1001987654321,
+   "date": 1700000060,
+   "text": "Avisos gerais",
+   "content_type": "messageText"
+  },
+  {
+   "id": 2097152,
+   "chat_id": -1001987654321,
+   "date": 1700000120,
+   "text": "Vídeo inaugural",
+   "media": {
+    "kind": "video",
+    "file_id": 1001,
+    "unique_id": "AgADuq01001",
+    "size": 1137137,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "video-inaugural.mp4",
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 3145728,
+   "chat_id": -1001987654321,
+   "date": 1700000180,
+   "text": "",
+   "media": {
+    "kind": "video",
+    "file_id": 1002,
+    "unique_id": "AgADuq01002",
+    "size": 1137274,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 4194304,
+   "chat_id": -1001987654321,
+   "date": 1700000240,
+   "text": "Foto do grupo 📸",
+   "media": {
+    "kind": "photo",
+    "file_id": 1003,
+    "unique_id": "AgADuq01003",
+    "size": 1137411,
+    "ext": "jpg",
+    "mime_type": "image/jpeg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messagePhoto"
+  },
+  {
+   "id": 5242880,
+   "chat_id": -1001987654321,
+   "date": 1700000300,
+   "text": "",
+   "media": {
+    "kind": "document",
+    "file_id": 1004,
+    "unique_id": "AgADuq01004",
+    "size": 1137548,
+    "ext": "pdf",
+    "mime_type": null,
+    "file_name": "Agenda.pdf",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  },
+  {
+   "id": 6291456,
+   "chat_id": -1001987654321,
+   "date": 1700000360,
+   "text": "Podcast 1",
+   "media": {
+    "kind": "audio",
+    "file_id": 1005,
+    "unique_id": "AgADuq01005",
+    "size": 1137685,
+    "ext": "mp3",
+    "mime_type": "audio/mpeg",
+    "file_name": "podcast-01.mp3",
+    "duration": 600
+   },
+   "content_type": "messageAudio"
+  },
+  {
+   "id": 7340032,
+   "chat_id": -1001987654321,
+   "date": 1700000420,
+   "text": "",
+   "media": {
+    "kind": "voice",
+    "file_id": 1006,
+    "unique_id": "AgADuq01006",
+    "size": 1137822,
+    "ext": "ogg",
+    "mime_type": "audio/ogg",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVoiceNote"
+  },
+  {
+   "id": 8388608,
+   "chat_id": -1001987654321,
+   "date": 1700000480,
+   "text": "ok",
+   "content_type": "messageText"
+  },
+  {
+   "id": 9437184,
+   "chat_id": -1001987654321,
+   "date": 1700000540,
+   "text": "",
+   "media": {
+    "kind": "video_note",
+    "file_id": 1007,
+    "unique_id": "AgADuq01007",
+    "size": 1137959,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageVideoNote"
+  },
+  {
+   "id": 10485760,
+   "chat_id": -1001987654321,
+   "date": 1700000600,
+   "text": "",
+   "media": {
+    "kind": "sticker",
+    "file_id": 1008,
+    "unique_id": "AgADuq01008",
+    "size": 1138096,
+    "ext": "webp",
+    "mime_type": "image/webp",
+    "file_name": null,
+    "duration": null
+   },
+   "content_type": "messageSticker"
+  },
+  {
+   "id": 11534336,
+   "chat_id": -1001987654321,
+   "date": 1700000660,
+   "text": "GIF engraçado",
+   "media": {
+    "kind": "animation",
+    "file_id": 1009,
+    "unique_id": "AgADuq01009",
+    "size": 1138233,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": "engracado.mp4",
+    "duration": null
+   },
+   "content_type": "messageAnimation"
+  },
+  {
+   "id": 12582912,
+   "chat_id": -1001987654321,
+   "date": 1700000720,
+   "text": "🙂",
+   "media": {
+    "kind": "video",
+    "file_id": 1010,
+    "unique_id": "AgADuq01010",
+    "size": 1138370,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 13631488,
+   "chat_id": -1001987654321,
+   "date": 1700000780,
+   "text": "1. Primeiro vídeo: revisão",
+   "media": {
+    "kind": "video",
+    "file_id": 1011,
+    "unique_id": "AgADuq01011",
+    "size": 1138507,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 14680064,
+   "chat_id": -1001987654321,
+   "date": 1700000840,
+   "text": "Vídeo*2? <final>",
+   "media": {
+    "kind": "video",
+    "file_id": 1012,
+    "unique_id": "AgADuq01012",
+    "size": 1138644,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 15728640,
+   "chat_id": -1001987654321,
+   "date": 1700000900,
+   "text": "x",
+   "media": {
+    "kind": "video",
+    "file_id": 1013,
+    "unique_id": "AgADuq01013",
+    "size": 1138781,
+    "ext": "mp4",
+    "mime_type": "video/mp4",
+    "file_name": null,
+    "duration": 600
+   },
+   "content_type": "messageVideo"
+  },
+  {
+   "id": 16777216,
+   "chat_id": -1001987654321,
+   "date": 1700000960,
+   "text": "📌 Anotações do vídeo",
+   "media": {
+    "kind": "document",
+    "file_id": 1014,
+    "unique_id": "AgADuq01014",
+    "size": 1138918,
+    "ext": "txt",
+    "mime_type": null,
+    "file_name": "notas.txt",
+    "duration": null
+   },
+   "content_type": "messageDocument"
+  }
+ ]
+}

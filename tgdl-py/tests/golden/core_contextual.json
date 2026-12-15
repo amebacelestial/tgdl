@@ -1,0 +1,200 @@
+{
+ "auto": [
+  {
+   "id": 2097152,
+   "path": "SemModulo/01. Boas-vindas ao canal.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "SemModulo/3145728.jpg"
+  },
+  {
+   "id": 5242880,
+   "path": "Álbum 1 – Paisagens/01. Episódio 1 O que é uma paisagem.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "Álbum 1 – Paisagens/02. Composição com paisagens.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "Álbum 1 – Paisagens/material/paisagens.pdf"
+  },
+  {
+   "id": 9437184,
+   "path": "Álbum 2 Retratos/01. Retrato de perfil 📈.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "Álbum 2 Retratos/02. Retrato de grupo (parte 1).mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "Álbum 2 Retratos/material/retratos.pdf"
+  },
+  {
+   "id": 12582912,
+   "path": "Álbum 2 Retratos/material/resumo-retratos.mp3"
+  },
+  {
+   "id": 15728640,
+   "path": "M03/01. Natureza morta.mp4"
+  },
+  {
+   "id": 17825792,
+   "path": "M04/01. Arquitetura.mp4"
+  },
+  {
+   "id": 18874368,
+   "path": "M04/material/18874368.webp"
+  },
+  {
+   "id": 19922944,
+   "path": "M04/material/grafico-predios.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "M05/01. Luzes da cidade.mp4"
+  },
+  {
+   "id": 23068672,
+   "path": "M05/02. 🙂.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "M05/03. Longas exposições.mp4"
+  }
+ ],
+ "linear": [
+  {
+   "id": 2097152,
+   "path": "_downloads/0001. Boas-vindas ao canal.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_downloads/0002. Cronograma.jpg"
+  },
+  {
+   "id": 5242880,
+   "path": "_downloads/0003. Episódio 1 O que é uma paisagem.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "_downloads/0004. 02. Composição com paisagens.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_downloads/0005.pdf"
+  },
+  {
+   "id": 9437184,
+   "path": "_downloads/0006. Retrato de perfil 📈.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_downloads/0007. Retrato de grupo (parte 1).mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_downloads/0008.pdf"
+  },
+  {
+   "id": 12582912,
+   "path": "_downloads/0009. Resumo em áudio.mp3"
+  },
+  {
+   "id": 15728640,
+   "path": "_downloads/0010. Natureza morta.mp4"
+  },
+  {
+   "id": 17825792,
+   "path": "_downloads/0011. Arquitetura.mp4"
+  },
+  {
+   "id": 18874368,
+   "path": "_downloads/0012.webp"
+  },
+  {
+   "id": 19922944,
+   "path": "_downloads/0013. Gráfico animado.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "_downloads/0014. Luzes da cidade.mp4"
+  },
+  {
+   "id": 23068672,
+   "path": "_downloads/0015. 🙂.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "_downloads/0016. Longas exposições.mp4"
+  }
+ ],
+ "mirror": [
+  {
+   "id": 2097152,
+   "path": "_mirror/2097152.mp4"
+  },
+  {
+   "id": 3145728,
+   "path": "_mirror/3145728.jpg"
+  },
+  {
+   "id": 5242880,
+   "path": "_mirror/5242880.mp4"
+  },
+  {
+   "id": 6291456,
+   "path": "_mirror/6291456.mp4"
+  },
+  {
+   "id": 7340032,
+   "path": "_mirror/paisagens.pdf"
+  },
+  {
+   "id": 9437184,
+   "path": "_mirror/9437184.mp4"
+  },
+  {
+   "id": 10485760,
+   "path": "_mirror/10485760.mp4"
+  },
+  {
+   "id": 11534336,
+   "path": "_mirror/retratos.pdf"
+  },
+  {
+   "id": 12582912,
+   "path": "_mirror/resumo-retratos.mp3"
+  },
+  {
+   "id": 15728640,
+   "path": "_mirror/15728640.mp4"
+  },
+  {
+   "id": 17825792,
+   "path": "_mirror/17825792.mp4"
+  },
+  {
+   "id": 18874368,
+   "path": "_mirror/18874368.webp"
+  },
+  {
+   "id": 19922944,
+   "path": "_mirror/grafico-predios.mp4"
+  },
+  {
+   "id": 22020096,
+   "path": "_mirror/22020096.mp4"
+  },
+  {
+   "id": 23068672,
+   "path": "_mirror/23068672.mp4"
+  },
+  {
+   "id": 24117248,
+   "path": "_mirror/24117248.mp4"
+  }
+ ]
+}
